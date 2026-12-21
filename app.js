@@ -29,11 +29,14 @@
 
     mvFilter: '30-100',
     litFilter: 2,
+    sourceFilter: 'all', // 'all' | 'market' | 'custom'
     activeCatalyst: 'all',
     searchQuery: '',
     showInactive: true,
     onlyAlert: false,
     expandedCode: '',
+    jsonpSeq: 0,
+    pendingAutoCalc: null, // 暂存前端自动 K 线算灯结果
 
     autoRefresh: true,
     countdown: 60,
@@ -261,6 +264,162 @@
     }
   }
 
+  /* ==================== 东财 JSONP K 线与浏览器端实时算灯 ==================== */
+  function fetchJsonp(url, cbParam = 'cb', timeoutMs = 8000) {
+    return new Promise((resolve, reject) => {
+      const cbName = `__lr_em_${Date.now()}_${++state.jsonpSeq}`;
+      const sep = url.includes('?') ? '&' : '?';
+      const script = document.createElement('script');
+      script.async = true;
+      script.referrerPolicy = 'no-referrer';
+      let done = false;
+
+      const cleanup = () => {
+        clearTimeout(timer);
+        try { delete window[cbName]; } catch (e) { window[cbName] = undefined; }
+        if (script.parentNode) script.parentNode.removeChild(script);
+      };
+
+      const timer = setTimeout(() => {
+        if (done) return;
+        done = true;
+        cleanup();
+        reject(new Error('timeout'));
+      }, timeoutMs);
+
+      window[cbName] = (data) => {
+        if (done) return;
+        done = true;
+        cleanup();
+        resolve(data);
+      };
+
+      script.onerror = () => {
+        if (done) return;
+        done = true;
+        cleanup();
+        reject(new Error('error'));
+      };
+
+      script.src = `${url}${sep}${cbParam}=${cbName}&_=${Date.now()}`;
+      document.head.appendChild(script);
+    });
+  }
+
+  function codeToSecid(code) {
+    return code.startsWith('SH') ? `1.${code.slice(2)}` : `0.${code.slice(2)}`;
+  }
+
+  async function fetchEmKlineJsonp(code, limit = 250) {
+    const secid = codeToSecid(code);
+    const url = `https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=${encodeURIComponent(secid)}&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&end=20500101&lmt=${limit}`;
+    const res = await fetchJsonp(url, 'cb', 7000);
+    const raw = (res && res.data && res.data.klines) || [];
+    return raw.map((line) => {
+      const p = String(line).split(',');
+      return {
+        date: p[0],
+        open: Number(p[1]),
+        close: Number(p[2]),
+        high: Number(p[3]),
+        low: Number(p[4]),
+        vol: Number(p[5]),
+        pct: Number(p[8]),
+        turn: Number(p[10]),
+      };
+    }).filter((b) => Number.isFinite(b.close) && b.close > 0);
+  }
+
+  function computeSignalsFromKline(bars, idxBars) {
+    if (!bars || bars.length < 15) return null;
+    const last = bars[bars.length - 1];
+    const yearHigh = Math.max(...bars.map((b) => b.high));
+    const drawdown = yearHigh > 0 ? Math.round(((last.close - yearHigh) / yearHigh) * 1000) / 10 : null;
+
+    // 1) ⚡ 试盘脚印
+    let trial = { on: false, detail: '近10日未检测到显著试盘回踩形态' };
+    if (bars.length >= 12) {
+      const win = bars.slice(-11);
+      for (let i = 1; i < win.length - 2; i++) {
+        const pc = win[i - 1].close;
+        if (pc <= 0) continue;
+        const b = win[i];
+        const highPct = ((b.high - pc) / pc) * 100;
+        const closePct = ((b.close - pc) / pc) * 100;
+        if (highPct >= 5.0 || closePct >= 5.0) {
+          const after = win.slice(i + 1, Math.min(win.length, i + 6));
+          if (after.length >= 2 && after.length <= 5) {
+            const avgVol = after.reduce((acc, x) => acc + x.vol, 0) / after.length;
+            const minClose = Math.min(...after.map((x) => x.close));
+            if (b.vol > 0 && avgVol <= b.vol * 0.85 && minClose >= pc * 0.985) {
+              const daysAgo = win.length - 1 - i;
+              trial = {
+                on: true,
+                detail: `${daysAgo}日前盘中冲高 +${highPct.toFixed(1)}%，随后 ${after.length} 日缩量至 ${Math.round((avgVol / b.vol) * 100)}% 回踩未破起涨点`,
+              };
+              break;
+            }
+          }
+        }
+      }
+    }
+
+    // 2) 🧊 地量冰点
+    let ice = { on: false, detail: '暂未满足深调横盘与连续3日地量条件' };
+    if (bars.length >= 20) {
+      const last8 = bars.slice(-8);
+      const boxHi = Math.max(...last8.map((x) => x.high));
+      const boxLo = Math.min(...last8.map((x) => x.low));
+      const boxAmp = boxLo > 0 ? ((boxHi - boxLo) / boxLo) * 100 : 99;
+      const vol20 = bars.slice(-20).reduce((a, x) => a + x.vol, 0) / 20;
+      const last3 = bars.slice(-3);
+      const volRatio20 = vol20 > 0 ? (last3.reduce((a, x) => a + x.vol, 0) / 3) / vol20 : 1;
+      const turns3 = last3.map((x) => x.turn).filter((t) => Number.isFinite(t) && t > 0);
+      const turnIce = turns3.length === 3 && turns3.every((t) => t >= 0.7 && t <= 3.8);
+      if (drawdown != null && drawdown <= -18 && boxAmp <= 20 && (turnIce || volRatio20 <= 0.68)) {
+        const tDesc = turns3.length === 3
+          ? `近3日换手均 ${(turns3.reduce((a, b) => a + b, 0) / 3).toFixed(2)}%`
+          : `近3日量能萎缩至20日均量 ${Math.round(volRatio20 * 100)}%`;
+        ice = { on: true, detail: `距高点回撤 ${Math.abs(drawdown).toFixed(1)}%，近8日振幅 ${boxAmp.toFixed(1)}%，${tDesc}` };
+      } else {
+        ice = { on: false, detail: `回撤 ${Math.abs(drawdown || 0).toFixed(1)}% / 8日振幅 ${boxAmp.toFixed(1)}% / 近3日量能比 ${Math.round(volRatio20 * 100)}%` };
+      }
+    }
+
+    // 3) 🧲 锁仓抗跌（大盘下跌日对照）
+    let lock = { on: false, detail: '近10日未触发大盘下跌逆势抗跌条件' };
+    if (idxBars && idxBars.length >= 12 && bars.length >= 12) {
+      const idxMap = new Map();
+      for (let j = 1; j < idxBars.length; j++) {
+        idxMap.set(idxBars[j].date, idxBars[j].pct);
+      }
+      let downDays = 0;
+      let resistDays = 0;
+      for (let j = bars.length - 10; j < bars.length; j++) {
+        if (j <= 5) continue;
+        const ip = idxMap.get(bars[j].date);
+        if (ip != null && ip <= -0.35) {
+          downDays++;
+          const prev5Low = Math.min(...bars.slice(j - 5, j).map((x) => x.low));
+          if (bars[j].pct > 0 || bars[j].low >= prev5Low) resistDays++;
+        }
+      }
+      if (downDays >= 1 && resistDays >= Math.max(1, Math.ceil(downDays * 0.6))) {
+        lock = { on: true, detail: `近10日大盘下跌 ${downDays} 次，逆势红盘/拒创新低 ${resistDays} 次` };
+      }
+    }
+
+    const miniBars = bars.slice(-15).map((b) => ({
+      date: b.date.slice(-5),
+      close: Number(b.close.toFixed(2)),
+      pct: Number((b.pct || 0).toFixed(2)),
+      vol: Math.round(b.vol),
+      turn: Number.isFinite(b.turn) ? Number(b.turn.toFixed(2)) : null,
+    }));
+
+    return { yearHigh, drawdown, trial, ice, lock, miniBars };
+  }
+
   /* ==================== 数据融合与规则判定 ==================== */
   function getAllCatalysts() {
     const base = (state.baseData && state.baseData.catalysts) || [];
@@ -283,10 +442,10 @@
     const base = (state.baseData && state.baseData.stocks) || [];
     const map = new Map();
     base.forEach((s) => {
-      if (!state.removedCodes.has(s.code)) map.set(s.code, s);
+      if (!state.removedCodes.has(s.code)) map.set(s.code, { ...s, isCustom: false });
     });
     state.customStocks.forEach((s) => {
-      if (!state.removedCodes.has(s.code)) map.set(s.code, s);
+      if (!state.removedCodes.has(s.code)) map.set(s.code, { ...s, isCustom: true, source_tag: s.source_tag || '⭐ 手动自选' });
     });
     return Array.from(map.values());
   }
@@ -560,6 +719,7 @@
                 <span class="strike-name" data-toggle-expand="${esc(s.code)}">${esc(s.name)}</span>
                 <span class="mv-chip num">${s.mv_yi != null ? `${s.mv_yi}亿` : '--'}</span>
                 <span class="sector-chip">${esc(s.sector || '')}</span>
+                ${s.source_tag ? `<span class="source-chip ${s.isCustom ? 'is-custom' : ''}">${esc(s.source_tag)}</span>` : ''}
                 ${s.isGraduated ? '<span class="state-badge is-graduated">🚀 已起爆·去涨停监控看</span>' : ''}
                 ${s.hitBuy ? '<span class="state-badge is-buy">🎯 触及低吸位</span>' : ''}
               </div>
@@ -639,11 +799,13 @@
     const filtered = allEvaluated.filter((s) => {
       if (!matchMvFilter(s.mv_yi, state.mvFilter)) return false;
       if (state.activeCatalyst !== 'all' && !s.linkedCatIds.includes(state.activeCatalyst)) return false;
+      if (state.sourceFilter === 'market' && s.isCustom) return false;
+      if (state.sourceFilter === 'custom' && !s.isCustom) return false;
       if (!s.hasRisk && s.lit_count < state.litFilter) return false;
       if (!state.showInactive && (s.isGraduated || s.isExpired)) return false;
       if (state.onlyAlert && !s.hitBuy) return false;
       if (q) {
-        const hay = `${s.name} ${s.code} ${s.sector || ''} ${s.note || ''}`.toLowerCase();
+        const hay = `${s.name} ${s.code} ${s.sector || ''} ${s.source_tag || ''} ${s.note || ''}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -686,6 +848,7 @@
               </div>
               <div class="name-meta">
                 <span>${esc(s.sector || '自选赛道')}</span>
+                ${s.source_tag ? `<span class="source-chip ${s.isCustom ? 'is-custom' : ''}">${esc(s.source_tag)}</span>` : ''}
                 ${s.turnover != null ? `<span class="num">换手 ${Number(s.turnover).toFixed(2)}%</span>` : ''}
               </div>
             </div>
@@ -838,7 +1001,9 @@
     state.baseData = payload;
     const metaEl = $('metaGenerated');
     if (metaEl && payload.meta) {
-      metaEl.textContent = `快照 ${payload.meta.generated_at || '--'}`;
+      const m = payload.meta;
+      const scanHint = m.scanned_candidates ? ` · 全市场海选 ${m.scanned_candidates} 只 → 深度扫描 ${m.qualified_smallcaps || m.total_stocks} 只` : '';
+      metaEl.textContent = `快照 ${m.generated_at || '--'}${scanHint}`;
     }
     renderAll();
     refreshLiveQuotes(false);
@@ -902,6 +1067,17 @@
       renderAll();
     });
 
+    const srcGroup = $('sourceFilterGroup');
+    if (srcGroup) {
+      srcGroup.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-src]');
+        if (!btn) return;
+        state.sourceFilter = btn.dataset.src;
+        srcGroup.querySelectorAll('.seg-btn').forEach((b) => b.classList.toggle('is-active', b === btn));
+        renderAll();
+      });
+    }
+
     $('onlyAlertChk').addEventListener('change', (e) => {
       state.onlyAlert = e.target.checked;
       renderAll();
@@ -962,6 +1138,9 @@
     // 添加股票弹窗
     $('addStockBtn').addEventListener('click', () => {
       $('stockForm').reset();
+      state.pendingAutoCalc = null;
+      const hint = $('autoCalcHint');
+      if (hint) { hint.hidden = true; hint.textContent = ''; }
       populateCatalystSelect();
       openModal('stockModal');
       setTimeout(() => $('fStockCode').focus(), 40);
@@ -971,14 +1150,43 @@
       const code = normalizeCode($('fStockCode').value);
       if (!code) { showToast('请输入有效的 6 位股票代码'); return; }
       $('fStockCode').value = code;
-      const cnt = await fetchGtimgBatch([code]);
-      const q = state.liveQuotes.get(code);
-      if (cnt > 0 && q) {
-        $('fStockName').value = q.name || '';
-        if (q.mv_yi != null) $('fStockMv').value = q.mv_yi;
-        showToast(`已查到 ${q.name}（现价 ${q.price} · ${q.mv_yi || '--'}亿）`);
-      } else {
-        showToast('未自动查到行情，可手动填入名称后保存');
+      const btn = $('lookupStockBtn');
+      const hint = $('autoCalcHint');
+      btn.disabled = true;
+      btn.textContent = '回溯K线算灯中…';
+      state.pendingAutoCalc = null;
+
+      try {
+        const [cnt, barsRes, idxRes] = await Promise.all([
+          fetchGtimgBatch([code]),
+          fetchEmKlineJsonp(code, 250).catch(() => null),
+          fetchEmKlineJsonp('SH000001', 40).catch(() => null),
+        ]);
+        const q = state.liveQuotes.get(code);
+        if (cnt > 0 && q) {
+          $('fStockName').value = q.name || '';
+          if (q.mv_yi != null) $('fStockMv').value = q.mv_yi;
+        }
+        const calc = computeSignalsFromKline(barsRes, idxRes);
+        if (calc) {
+          state.pendingAutoCalc = { code, ...calc };
+          if (calc.drawdown != null) $('fStockDd').value = calc.drawdown;
+          $('fSigTrial').checked = calc.trial.on;
+          $('fSigIce').checked = calc.ice.on;
+          $('fSigLock').checked = calc.lock.on;
+          if (hint) {
+            hint.hidden = false;
+            hint.textContent = `已基于近250日真实K线自动算灯：回撤 ${calc.drawdown ?? '--'}% · ⚡试盘(${calc.trial.on ? '亮' : '灭'}) · 🧊地量(${calc.ice.on ? '亮' : '灭'}) · 🧲抗跌(${calc.lock.on ? '亮' : '灭'})`;
+          }
+          showToast(`已查到 ${q ? q.name : code} 并完成 250 日 K 线自动算灯`);
+        } else if (cnt > 0 && q) {
+          showToast(`已查到 ${q.name}（现价 ${q.price} · ${q.mv_yi || '--'}亿），K线超时请手动微调信号灯`);
+        } else {
+          showToast('未自动查到行情，可手动填入名称后保存');
+        }
+      } finally {
+        btn.disabled = false;
+        btn.textContent = '查行情+自动算灯';
       }
     });
 
@@ -989,8 +1197,9 @@
       if (!code || !name) { showToast('请填写正确的代码与股票名称'); return; }
 
       const live = state.liveQuotes.get(code) || {};
+      const autoCalc = state.pendingAutoCalc && state.pendingAutoCalc.code === code ? state.pendingAutoCalc : null;
       const mvVal = $('fStockMv').value ? Number($('fStockMv').value) : (live.mv_yi ?? 60);
-      const ddVal = $('fStockDd').value ? Number($('fStockDd').value) : -24.0;
+      const ddVal = $('fStockDd').value ? Number($('fStockDd').value) : (autoCalc && autoCalc.drawdown != null ? autoCalc.drawdown : -24.0);
       const catId = $('fStockCatalyst').value;
       const sigTrialOn = $('fSigTrial').checked;
       const sigIceOn = $('fSigIce').checked;
@@ -1001,6 +1210,7 @@
         code,
         name,
         sector: $('fStockSector').value.trim() || '自选观察',
+        source_tag: '⭐ 手动自选',
         note: $('fStockNote').value.trim() || '手动加入左侧蓄势雷达',
         price: live.price ?? null,
         pre_close: live.pre_close ?? null,
@@ -1008,19 +1218,19 @@
         mv_yi: mvVal,
         turnover: live.turnover ?? null,
         pe_ttm: null,
-        year_high: live.price && ddVal < 0 ? Number((live.price / (1 + ddVal / 100)).toFixed(2)) : null,
+        year_high: autoCalc && autoCalc.yearHigh ? autoCalc.yearHigh : (live.price && ddVal < 0 ? Number((live.price / (1 + ddVal / 100)).toFixed(2)) : null),
         drawdown_pct: ddVal,
         holder: null,
         catalyst_ids: catId ? [catId] : [],
         signals: {
-          trial: { on: sigTrialOn, detail: sigTrialOn ? '手动确认近10日有试盘脉冲并缩量回踩' : '未标记试盘脚印' },
-          ice: { on: sigIceOn, detail: sigIceOn ? '手动确认深调横盘且连续地量缩量' : '未标记地量冰点' },
-          lock: { on: sigLockOn, detail: sigLockOn ? '手动确认抗跌/筹码集中锁仓' : '未标记锁仓抗跌' },
+          trial: { on: sigTrialOn, detail: autoCalc ? autoCalc.trial.detail : (sigTrialOn ? '手动确认近10日有试盘脉冲并缩量回踩' : '未标记试盘脚印') },
+          ice: { on: sigIceOn, detail: autoCalc ? autoCalc.ice.detail : (sigIceOn ? '手动确认深调横盘且连续地量缩量' : '未标记地量冰点') },
+          lock: { on: sigLockOn, detail: autoCalc ? autoCalc.lock.detail : (sigLockOn ? '手动确认抗跌/筹码集中锁仓' : '未标记锁仓抗跌') },
           catalyst: { on: false, t_days: null, event_id: catId || null, event_title: '', detail: '暂无近催化' },
           risk: { on: sigRiskOn, label: sigRiskOn ? '手动标记避雷' : '筹码安全', detail: sigRiskOn ? '手动标记存在派发或业绩隐患' : '未见派发隐患' },
         },
         lit_count: 0,
-        mini_bars: [],
+        mini_bars: autoCalc ? autoCalc.miniBars : [],
       };
 
       state.removedCodes.delete(code);

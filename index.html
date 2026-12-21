@@ -42,7 +42,7 @@
           </div>
           <div class="brand-text">
             <h1>左侧蓄势雷达</h1>
-            <span class="brand-sub">筹码洗净 × 主力试盘 × 催化倒计时 · 14:30 尾盘低吸核心</span>
+            <span class="brand-sub">全市场自动海选 × 筹码洗净 × 主力试盘 × 催化倒计时 · 14:30 尾盘低吸核心</span>
           </div>
         </div>
 
@@ -164,6 +164,11 @@
           <span class="section-sub" id="tableCountHint">按：亮灯数量 &gt; 催化紧迫度 排序 · 红雷强制踢到底部</span>
         </div>
         <div class="table-toggles">
+          <div class="seg-group" id="sourceFilterGroup">
+            <button class="seg-btn is-active" type="button" data-src="all">全部来源</button>
+            <button class="seg-btn" type="button" data-src="market">📡 全市场海选</button>
+            <button class="seg-btn" type="button" data-src="custom">⭐ 手动自选</button>
+          </div>
           <label class="toggle-chip" title="勾选以展示当日大涨超过+7%已毕业或逻辑已失效的标的">
             <input type="checkbox" id="showInactiveChk" checked />
             <span>显示已起爆/失效</span>
@@ -237,7 +242,7 @@
             <span>股票代码（6位数字）*</span>
             <div class="inline-lookup">
               <input id="fStockCode" type="text" placeholder="如 300548 或 600406" required />
-              <button id="lookupStockBtn" class="btn-secondary-sm" type="button">自动查行情</button>
+              <button id="lookupStockBtn" class="btn-secondary-sm" type="button">查行情+自动算灯</button>
             </div>
           </label>
           <label class="field">
@@ -278,7 +283,8 @@
         </div>
 
         <div class="field">
-          <span>手动确认左侧信号灯（自动拉取K线后也会自动判定）</span>
+          <span>左侧信号灯（点上方「查行情+自动算灯」自动回溯250日K线判定，也可微调）</span>
+          <div id="autoCalcHint" class="auto-calc-hint" hidden></div>
           <div class="signal-checkboxes">
             <label class="sig-chk"><input type="checkbox" id="fSigTrial" checked /> ⚡ 试盘脚印</label>
             <label class="sig-chk"><input type="checkbox" id="fSigIce" checked /> 🧊 地量冰点</label>
