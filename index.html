@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="no-referrer" />
+  <title>A股左侧蓄势雷达 · 低市值低吸精选</title>
+  <meta name="description" content="A股左侧蓄势雷达：在低市值股票拉涨停前 3~15 天，识别筹码洗净 + 主力留过脚印 + 临近催化的标的，自动点亮 4+1 左侧信号灯。" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b162a'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%2310b981' stroke-width='3.5' stroke-dasharray='7 5'/%3E%3Ccircle cx='32' cy='32' r='11' fill='none' stroke='%2338bdf8' stroke-width='2.5'/%3E%3Ccircle cx='32' cy='32' r='4.5' fill='%23f59e0b'/%3E%3C/svg%3E" />
+  <script>
+    (function () {
+      try {
+        var saved =
+          localStorage.getItem('ashare_left_radar_theme') ||
+          localStorage.getItem('ashare_hub_theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <!-- 吸顶顶栏 -->
+  <header class="site-header">
+    <div class="header-accent" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <div class="header-top">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none">
+              <circle cx="14" cy="14" r="10.5" stroke="#10b981" stroke-width="2" stroke-opacity="0.45" />
+              <circle cx="14" cy="14" r="6" stroke="#38bdf8" stroke-width="1.8" stroke-opacity="0.7" />
+              <path d="M14 14L21.5 7.5" stroke="#34d399" stroke-width="2.3" stroke-linecap="round" />
+              <circle cx="14" cy="14" r="2.3" fill="#f59e0b" />
+            </svg>
+          </div>
+          <div class="brand-text">
+            <h1>左侧蓄势雷达</h1>
+            <span class="brand-sub">筹码洗净 × 主力试盘 × 催化倒计时 · 14:30 尾盘低吸核心</span>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <button id="liveQuoteBtn" class="btn-header btn-live" type="button" title="直连腾讯财经 0.5s 刷新全池实时价、涨跌幅与触价提醒">
+            <svg class="icon icon-spin-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+            </svg>
+            <span id="liveQuoteLabel">刷新行情</span>
+          </button>
+
+          <button id="autoBtn" class="btn-header btn-auto is-active" type="button" title="盘中每 60 秒自动刷新实时价与低吸/止损/起爆状态">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span id="autoBtnLabel">自动监测 · 60s</span>
+          </button>
+
+          <button id="backupBtn" class="btn-header" type="button" title="导出或导入个人自选股、备忘价与催化日历">
+            <span>备份</span>
+          </button>
+
+          <button id="themeBtn" class="btn-header btn-icon-only" type="button" aria-label="切换深浅模式" title="切换深色 / 浅色模式">
+            <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l1.41 1.41" />
+            </svg>
+            <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="snapshot-bar">
+        <div class="snapshot-left">
+          <span class="status-pill" id="phaseBadge">时段检测中</span>
+          <span id="metaGenerated">快照 --</span>
+          <span class="sep">·</span>
+          <span id="summaryStats">击球区 -- 只 · 观察池 -- 只</span>
+        </div>
+        <div class="snapshot-right">
+          <span id="liveQuoteStatus" class="live-quote-pill">待同步实时行情</span>
+          <span class="sep">·</span>
+          <span class="tip-inline">双屏搭配：右屏开【赛道双龙榜】确认中军企稳</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- ==================== 模块 1：顶部筛子 + 催化日历条 ==================== -->
+    <section class="control-card" aria-label="筛选与催化日历">
+      <div class="filter-row">
+        <div class="filter-group">
+          <span class="filter-label">市值范围</span>
+          <div class="seg-group" id="mvFilterGroup">
+            <button class="seg-btn is-active" type="button" data-mv="30-100">30-100亿</button>
+            <button class="seg-btn" type="button" data-mv="20-60">20-60亿</button>
+            <button class="seg-btn" type="button" data-mv="50-150">50-150亿</button>
+            <button class="seg-btn" type="button" data-mv="all">全部</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">亮灯数</span>
+          <div class="seg-group" id="litFilterGroup">
+            <button class="seg-btn is-active" type="button" data-lit="2">≥2灯</button>
+            <button class="seg-btn" type="button" data-lit="3">≥3灯</button>
+            <button class="seg-btn" type="button" data-lit="1">≥1灯</button>
+            <button class="seg-btn" type="button" data-lit="0">全部</button>
+          </div>
+        </div>
+
+        <div class="filter-search-actions">
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-3.5-3.5" stroke-linecap="round" />
+            </svg>
+            <input id="searchInput" type="search" placeholder="搜名称 / 代码 / 赛道…" autocomplete="off" />
+          </div>
+          <button id="addStockBtn" class="btn-primary-sm" type="button">+ 添加股票</button>
+          <button id="addCatalystBtn" class="btn-secondary-sm" type="button">+ 新增催化</button>
+        </div>
+      </div>
+
+      <!-- 催化日历条 -->
+      <div class="catalyst-bar-wrap">
+        <div class="catalyst-bar-head">
+          <span class="filter-label">⏳ 催化日历条</span>
+          <span class="catalyst-hint">点击任意催化卡片，下方击球区与观察列表立刻联动只显示对应受益股</span>
+        </div>
+        <div class="catalyst-strip" id="catalystStrip" role="list"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 模块 2：★ 击球区（置顶大卡片 · 最多 5 只） ==================== -->
+    <section class="strike-zone-section" aria-label="击球区精选">
+      <div class="section-head">
+        <div class="section-title-wrap">
+          <h2><span class="star-badge">★</span> 击球区 · 3～4 灯精选置顶</h2>
+          <span class="section-sub" id="strikeZoneSub">仅展示亮起 3～4 盏正向灯、未踩红雷的精选标的（最多 5 只）</span>
+        </div>
+        <div class="legend-inline">
+          <span class="mini-pill is-trial">⚡试盘</span>
+          <span class="mini-pill is-ice">🧊地量</span>
+          <span class="mini-pill is-lock">🧲锁仓</span>
+          <span class="mini-pill is-cat">⏳T-N催化</span>
+        </div>
+      </div>
+
+      <div class="strike-grid" id="strikeZoneList"></div>
+    </section>
+
+    <!-- ==================== 模块 3：蓄势观察列表 ==================== -->
+    <section class="table-section" aria-label="蓄势观察列表">
+      <div class="table-toolbar">
+        <div class="section-title-wrap">
+          <h2>蓄势观察列表</h2>
+          <span class="section-sub" id="tableCountHint">按：亮灯数量 &gt; 催化紧迫度 排序 · 红雷强制踢到底部</span>
+        </div>
+        <div class="table-toggles">
+          <label class="toggle-chip" title="勾选以展示当日大涨超过+7%已毕业或逻辑已失效的标的">
+            <input type="checkbox" id="showInactiveChk" checked />
+            <span>显示已起爆/失效</span>
+          </label>
+          <label class="toggle-chip" title="仅看触发了理想低吸价提醒的标的">
+            <input type="checkbox" id="onlyAlertChk" />
+            <span>仅看触及低吸价</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="radar-table">
+          <thead>
+            <tr>
+              <th class="col-name">名称 / 市值</th>
+              <th class="col-price num">现价 / 涨跌</th>
+              <th class="col-dd num">距高点回撤</th>
+              <th class="col-lights">4 盏左侧信号灯（悬停看依据）</th>
+              <th class="col-risk">排雷标</th>
+              <th class="col-memo">备忘价（低吸 / 放弃）</th>
+            </tr>
+          </thead>
+          <tbody id="radarTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 规则速查折叠卡片 -->
+    <details class="rules-card">
+      <summary>📖 4+1 左侧信号灯判定口径 &amp; 自动毕业/失效纪律说明</summary>
+      <div class="rules-grid">
+        <div class="rule-item">
+          <div class="rule-title">⚡ 试盘脚印</div>
+          <p>近 10 个交易日内出现过单日脉冲大涨（盘中 ≥+5% 或炸板），随后 2～5 天缩量回踩且不跌破起涨点，证明有活跃主力测试抛压。</p>
+        </div>
+        <div class="rule-item">
+          <div class="rule-title">🧊 地量冰点</div>
+          <p>股价距年内高点回调较深（≥18%）、近 8 日箱体窄幅震荡，且连续 3 日换手率萎缩至极低区间（约 1.5%–3.5%），卖压衰竭。</p>
+        </div>
+        <div class="rule-item">
+          <div class="rule-title">🧲 锁仓/抗跌</div>
+          <p>满足其一即亮：① 大盘下跌日逆势红盘或拒绝创近 5 日新低；② 最新一期股东户数环比减少，筹码向先手资金集中。</p>
+        </div>
+        <div class="rule-item">
+          <div class="rule-title">⏳ 催化倒计时</div>
+          <p>未来 15 个交易日内有明确节点（年报预增窗口、行业大会、海外财报等），显示 T-N 天，避免无限期干耗。</p>
+        </div>
+        <div class="rule-item is-danger">
+          <div class="rule-title">🔴 派发避雷（反向扣分）</div>
+          <p>最新股东户数单期大增超 5%，或存在业绩预亏/暴雷隐患，强制标红并踢到列表底部，严防抄底抄进出货陷阱。</p>
+        </div>
+        <div class="rule-item is-discipline">
+          <div class="rule-title">🛡️ 自动毕业 &amp; 自动失效</div>
+          <p>当日大涨超 +7% 或涨停 → 变灰提示「已起爆·去涨停监控看」防追高；催化归零超 2 交易日无反应或跌破放弃价 → 标灰「逻辑失效·建议移出」。</p>
+        </div>
+      </div>
+    </details>
+  </main>
+
+  <!-- 添加股票弹窗 -->
+  <div class="modal-backdrop" id="stockModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="stockModalTitle">
+      <div class="modal-head">
+        <h3 id="stockModalTitle">添加观察标的到左侧雷达</h3>
+        <button class="modal-close" type="button" data-close-modal="stockModal" aria-label="关闭">✕</button>
+      </div>
+      <form id="stockForm" class="modal-body">
+        <div class="form-row-2">
+          <label class="field">
+            <span>股票代码（6位数字）*</span>
+            <div class="inline-lookup">
+              <input id="fStockCode" type="text" placeholder="如 300548 或 600406" required />
+              <button id="lookupStockBtn" class="btn-secondary-sm" type="button">自动查行情</button>
+            </div>
+          </label>
+          <label class="field">
+            <span>股票名称 *</span>
+            <input id="fStockName" type="text" placeholder="点击查行情自动填入" required />
+          </label>
+        </div>
+
+        <div class="form-row-3">
+          <label class="field">
+            <span>所属赛道</span>
+            <input id="fStockSector" type="text" placeholder="如 新型电网 / 算力硬件" />
+          </label>
+          <label class="field">
+            <span>总市值（亿元）</span>
+            <input id="fStockMv" type="number" step="0.1" placeholder="自动识别" />
+          </label>
+          <label class="field">
+            <span>距高点回撤（%）</span>
+            <input id="fStockDd" type="number" step="0.1" placeholder="如 -25.0" />
+          </label>
+        </div>
+
+        <div class="form-row-2">
+          <label class="field">
+            <span>理想低吸价（元）</span>
+            <input id="fBuyPrice" type="number" step="0.01" placeholder="触及自动高亮提醒" />
+          </label>
+          <label class="field">
+            <span>跌破放弃价（元）</span>
+            <input id="fStopPrice" type="number" step="0.01" placeholder="跌破自动标灰失效" />
+          </label>
+        </div>
+
+        <div class="field">
+          <span>关联催化日历事件</span>
+          <select id="fStockCatalyst"></select>
+        </div>
+
+        <div class="field">
+          <span>手动确认左侧信号灯（自动拉取K线后也会自动判定）</span>
+          <div class="signal-checkboxes">
+            <label class="sig-chk"><input type="checkbox" id="fSigTrial" checked /> ⚡ 试盘脚印</label>
+            <label class="sig-chk"><input type="checkbox" id="fSigIce" checked /> 🧊 地量冰点</label>
+            <label class="sig-chk"><input type="checkbox" id="fSigLock" /> 🧲 锁仓抗跌</label>
+            <label class="sig-chk is-risk"><input type="checkbox" id="fSigRisk" /> 🔴 派发避雷</label>
+          </div>
+        </div>
+
+        <label class="field">
+          <span>一句话核心逻辑备注</span>
+          <input id="fStockNote" type="text" placeholder="如：海外变压器订单放量，缩量回踩20日线" />
+        </label>
+
+        <div class="modal-foot">
+          <button class="btn-secondary-sm" type="button" data-close-modal="stockModal">取消</button>
+          <button class="btn-primary-sm" type="submit">加入左侧雷达</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 新增催化事件弹窗 -->
+  <div class="modal-backdrop" id="catalystModal" hidden>
+    <div class="modal-card modal-sm" role="dialog" aria-modal="true" aria-labelledby="catalystModalTitle">
+      <div class="modal-head">
+        <h3 id="catalystModalTitle">新增催化日历节点</h3>
+        <button class="modal-close" type="button" data-close-modal="catalystModal" aria-label="关闭">✕</button>
+      </div>
+      <form id="catalystForm" class="modal-body">
+        <label class="field">
+          <span>催化事件名称 *</span>
+          <input id="fCatTitle" type="text" placeholder="如：英伟达 GTC 大会 / 某行业招标" required />
+        </label>
+        <div class="form-row-2">
+          <label class="field">
+            <span>预计催化日期 *</span>
+            <input id="fCatDate" type="date" required />
+          </label>
+          <label class="field">
+            <span>事件类型</span>
+            <select id="fCatCategory">
+              <option value="产业大会">产业大会</option>
+              <option value="业绩窗口">业绩窗口</option>
+              <option value="海外财报">海外财报</option>
+              <option value="政策/发射">政策/发射</option>
+              <option value="涨价周期">涨价周期</option>
+            </select>
+          </label>
+        </div>
+        <label class="field">
+          <span>关联股票代码（逗号分隔，留空可按赛道自动匹配）</span>
+          <input id="fCatCodes" type="text" placeholder="如：300548, 300620" />
+        </label>
+        <label class="field">
+          <span>事件看点说明</span>
+          <input id="fCatDesc" type="text" placeholder="一句话说明催化逻辑" />
+        </label>
+        <div class="modal-foot">
+          <button class="btn-secondary-sm" type="button" data-close-modal="catalystModal">取消</button>
+          <button class="btn-primary-sm" type="submit">保存催化节点</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 备忘价快速设置弹窗 -->
+  <div class="modal-backdrop" id="memoModal" hidden>
+    <div class="modal-card modal-xs" role="dialog" aria-modal="true" aria-labelledby="memoModalTitle">
+      <div class="modal-head">
+        <h3 id="memoModalTitle">设置低吸 / 放弃备忘价</h3>
+        <button class="modal-close" type="button" data-close-modal="memoModal" aria-label="关闭">✕</button>
+      </div>
+      <form id="memoForm" class="modal-body">
+        <div class="memo-stock-banner" id="memoStockBanner">--</div>
+        <input type="hidden" id="memoStockCode" />
+        <div class="form-row-2">
+          <label class="field">
+            <span>🎯 理想低吸价（元）</span>
+            <input id="memoBuyInput" type="number" step="0.01" placeholder="跌到此价高亮提醒" />
+          </label>
+          <label class="field">
+            <span>🛑 跌破放弃价（元）</span>
+            <input id="memoStopInput" type="number" step="0.01" placeholder="跌破自动标灰失效" />
+          </label>
+        </div>
+        <div class="quick-pct-row" id="memoQuickBtns">
+          <button type="button" class="quick-chip" data-buy="-3" data-stop="-7">现价 -3% 低吸 / -7% 放弃</button>
+          <button type="button" class="quick-chip" data-buy="-2" data-stop="-5">现价 -2% 低吸 / -5% 放弃</button>
+        </div>
+        <div class="modal-foot">
+          <button class="btn-danger-ghost" type="button" id="clearMemoBtn">清除备忘价</button>
+          <div class="spacer"></div>
+          <button class="btn-secondary-sm" type="button" data-close-modal="memoModal">取消</button>
+          <button class="btn-primary-sm" type="submit">保存提醒</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 备份导入导出弹窗 -->
+  <div class="modal-backdrop" id="backupModal" hidden>
+    <div class="modal-card modal-sm" role="dialog" aria-modal="true">
+      <div class="modal-head">
+        <h3>个人配置备份与恢复</h3>
+        <button class="modal-close" type="button" data-close-modal="backupModal" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-desc">包含你设置的所有「理想低吸价 / 跌破放弃价」、手动添加的股票、已移出列表与自定义催化日历。</p>
+        <div class="backup-actions">
+          <button id="exportJsonBtn" class="btn-primary-sm" type="button">导出 JSON 备份</button>
+          <label class="btn-secondary-sm file-btn">
+            导入 JSON 恢复
+            <input id="importJsonInput" type="file" accept=".json" hidden />
+          </label>
+          <button id="resetAllBtn" class="btn-danger-ghost" type="button">恢复默认配置</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./data-fallback.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+name: 更新左侧蓄势雷达并部署 GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+  schedule:
+    # 北京时间 08:37、11:37、14:17（尾盘低吸前核心刷新）、15:41（盘后复盘）
+    - cron: "37 0 * * 1-5"
+    - cron: "37 3 * * 1-5"
+    - cron: "17 6 * * 1-5"
+    - cron: "41 7 * * 1-5"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-left-radar"
+  cancel-in-progress: false
+
+jobs:
+  fetch-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 检出仓库代码
+        uses: actions/checkout@v4
+
+      - name: 设置 Python 环境
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 采集左侧蓄势雷达数据与 4+1 信号灯
+        run: |
+          python3 fetch_left_radar.py --out data.json --fallback-js data-fallback.js
+
+      - name: 若数据有变化则自动提交回仓库
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet data.json data-fallback.js; then
+            git add data.json data-fallback.js
+            git commit -m "chore(data): 自动更新左侧蓄势雷达快照 [skip ci]"
+            git push
+          else
+            echo "数据无变化，跳过提交"
+          fi
+
+      - name: 准备 Pages 静态发布目录
+        run: |
+          mkdir -p _site
+          cp index.html styles.css app.js data.json data-fallback.js .nojekyll _site/
+
+      - name: 配置 GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: 上传静态产物
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: 发布到 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
