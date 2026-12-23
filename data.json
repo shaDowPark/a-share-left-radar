@@ -1,18 +1,18 @@
 {
   "meta": {
-    "generated_at": "2026-12-23 21:59:58",
+    "generated_at": "2026-12-23 23:11:03",
     "trade_date": "2026-12-23",
     "mode": "full_market_scan",
-    "scanned_candidates": 430,
-    "qualified_smallcaps": 270,
+    "scanned_candidates": 431,
+    "qualified_smallcaps": 271,
     "total_stocks": 120,
     "channel_stats": {
       "holder_concentrated": 265,
       "earnings_positive": 120,
-      "org_surveys": 34,
+      "org_surveys": 35,
       "market_clist": 0
     },
-    "note": "全市场自动海选 430 只 → 深度扫描 270 只低市值股 → 精选 120 只"
+    "note": "全市场自动海选 431 只 → 深度扫描 271 只低市值股 → 精选 120 只"
   },
   "catalysts": [
     {
@@ -7298,7 +7298,7 @@
       "name": "天玛智控",
       "sector": "计算机软件",
       "source_tag": "🔍 机构密调",
-      "note": "近期获 12 家机构密集调研",
+      "note": "近期获 11 家机构密集调研",
       "price": 13.53,
       "pre_close": 13.53,
       "pct": 0.0,
