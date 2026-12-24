@@ -5,7 +5,8 @@ on:
     branches: ["main"]
   workflow_dispatch:
   schedule:
-    # 北京时间 08:37、11:37、14:17（尾盘低吸前核心刷新）、15:41（盘后复盘）
+    # 北京时间 06:19（全球低峰首班）、08:37、11:37、14:17（尾盘低吸前核心刷新）、15:41（盘后复盘）
+    - cron: "19 22 * * 0-4"
     - cron: "37 0 * * 1-5"
     - cron: "37 3 * * 1-5"
     - cron: "17 6 * * 1-5"
@@ -21,12 +22,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  fetch-and-deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
-
     steps:
       - name: 检出仓库代码
         uses: actions/checkout@v4
@@ -64,6 +61,16 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: "_site"
+
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: 等待 Artifact 元数据索引同步
+        run: sleep 5
 
       - name: 发布到 GitHub Pages
         id: deployment
