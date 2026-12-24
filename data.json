@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-24 22:03:52",
+    "generated_at": "2026-12-24 23:06:13",
     "trade_date": "2026-12-24",
     "mode": "full_market_scan",
     "scanned_candidates": 429,
@@ -12073,7 +12073,11 @@
       "year_high": 29.23,
       "year_low": 11.97,
       "drawdown_pct": -45.7,
-      "holder": null,
+      "holder": {
+        "end_date": "2026-09-30",
+        "holder_num": 20659,
+        "ratio_pct": -22.53
+      },
       "earnings": {
         "name": "山东赫达",
         "predict_type": "预增",
@@ -12098,7 +12102,7 @@
         },
         "lock": {
           "on": true,
-          "detail": "近10日大盘下跌 3 次，逆势红盘/拒创新低 3 次"
+          "detail": "最新股东户数环比 -22.53%（筹码集中）；近10日大盘下跌 3 次，逆势红盘/拒创新低 3 次"
         },
         "catalyst": {
           "on": true,
@@ -14835,7 +14839,11 @@
       "year_high": 73.33,
       "year_low": 19.63,
       "drawdown_pct": -72.4,
-      "holder": null,
+      "holder": {
+        "end_date": "2026-09-30",
+        "holder_num": 110101,
+        "ratio_pct": -6.8
+      },
       "earnings": null,
       "catalyst_ids": [
         "cls_917771",
@@ -14853,7 +14861,7 @@
         },
         "lock": {
           "on": true,
-          "detail": "近10日大盘下跌 3 次，逆势红盘/拒创新低 2 次"
+          "detail": "最新股东户数环比 -6.80%（筹码集中）；近10日大盘下跌 3 次，逆势红盘/拒创新低 2 次"
         },
         "catalyst": {
           "on": true,
