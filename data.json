@@ -1,18 +1,18 @@
 {
   "meta": {
-    "generated_at": "2026-12-29 23:12:46",
+    "generated_at": "2026-12-29 23:56:57",
     "trade_date": "2026-12-29",
     "mode": "full_market_scan",
-    "scanned_candidates": 432,
-    "qualified_smallcaps": 270,
+    "scanned_candidates": 433,
+    "qualified_smallcaps": 271,
     "total_stocks": 120,
     "channel_stats": {
-      "holder_concentrated": 264,
+      "holder_concentrated": 265,
       "earnings_positive": 120,
       "org_surveys": 37,
       "market_clist": 0
     },
-    "note": "全市场自动海选 432 只 → 深度扫描 270 只低市值股 → 精选 120 只"
+    "note": "全市场自动海选 433 只 → 深度扫描 271 只低市值股 → 精选 120 只"
   },
   "catalysts": [
     {
@@ -12866,6 +12866,168 @@
       ]
     },
     {
+      "code": "SH688268",
+      "name": "华特气体",
+      "sector": "化学原料",
+      "source_tag": "🧲 筹码骤降",
+      "note": "全市场自动海选发现 · 所属行业：化学原料",
+      "price": 84.35,
+      "pre_close": 83.81,
+      "pct": 0.64,
+      "mv_yi": 107.7,
+      "float_mv_yi": 107.7,
+      "turnover": 1.96,
+      "pe_ttm": 58.65,
+      "year_high": 289.5,
+      "year_low": 56.16,
+      "drawdown_pct": -70.9,
+      "holder": {
+        "name": "华特气体",
+        "end_date": "2026-12-18",
+        "holder_num": 32646,
+        "ratio_pct": -3.09
+      },
+      "earnings": null,
+      "catalyst_ids": [
+        "cls_921432"
+      ],
+      "catalyst_expired": false,
+      "signals": {
+        "trial": {
+          "on": false,
+          "detail": "近10日未检测到显著试盘回踩形态"
+        },
+        "ice": {
+          "on": true,
+          "detail": "距高点回撤 70.9%，近8日振幅 16.7%，近3日换手均 2.29%"
+        },
+        "lock": {
+          "on": true,
+          "detail": "最新股东户数环比 -3.09%（筹码集中）"
+        },
+        "catalyst": {
+          "on": true,
+          "t_days": 0,
+          "event_id": "cls_921432",
+          "event_title": "2026年中国化学纤维工业协会碳纤维…",
+          "detail": "2026年中国化学纤维工业协会碳纤维…（2026-12-29，今日兑现）"
+        },
+        "risk": {
+          "on": false,
+          "label": "筹码安全",
+          "detail": "股东户数与业绩预告未见派发/暴雷风险"
+        }
+      },
+      "lit_count": 3,
+      "mini_bars": [
+        {
+          "date": "12-09",
+          "close": 93.17,
+          "pct": -0.41,
+          "vol": 6436323.0,
+          "turn": 5.05
+        },
+        {
+          "date": "12-10",
+          "close": 95.7,
+          "pct": 2.72,
+          "vol": 8256323.0,
+          "turn": 6.47
+        },
+        {
+          "date": "12-11",
+          "close": 94.12,
+          "pct": -1.65,
+          "vol": 6355920.0,
+          "turn": 4.98
+        },
+        {
+          "date": "12-14",
+          "close": 91.8,
+          "pct": -2.46,
+          "vol": 4622598.0,
+          "turn": 3.62
+        },
+        {
+          "date": "12-15",
+          "close": 94.52,
+          "pct": 2.96,
+          "vol": 5359028.0,
+          "turn": 4.2
+        },
+        {
+          "date": "12-16",
+          "close": 93.75,
+          "pct": -0.81,
+          "vol": 4127014.0,
+          "turn": 3.24
+        },
+        {
+          "date": "12-17",
+          "close": 92.89,
+          "pct": -0.92,
+          "vol": 3469167.0,
+          "turn": 2.72
+        },
+        {
+          "date": "12-18",
+          "close": 91.21,
+          "pct": -1.81,
+          "vol": 3511334.0,
+          "turn": 2.75
+        },
+        {
+          "date": "12-21",
+          "close": 92.02,
+          "pct": 0.89,
+          "vol": 2735815.0,
+          "turn": 2.15
+        },
+        {
+          "date": "12-22",
+          "close": 87.88,
+          "pct": -4.5,
+          "vol": 3447632.0,
+          "turn": 2.7
+        },
+        {
+          "date": "12-23",
+          "close": 86.17,
+          "pct": -1.95,
+          "vol": 4547126.0,
+          "turn": 3.57
+        },
+        {
+          "date": "12-24",
+          "close": 86.88,
+          "pct": 0.82,
+          "vol": 2918649.0,
+          "turn": 2.29
+        },
+        {
+          "date": "12-25",
+          "close": 83.28,
+          "pct": -4.14,
+          "vol": 3294259.0,
+          "turn": 2.58
+        },
+        {
+          "date": "12-28",
+          "close": 83.81,
+          "pct": 0.64,
+          "vol": 2970493.0,
+          "turn": 2.33
+        },
+        {
+          "date": "12-29",
+          "close": 84.35,
+          "pct": 0.64,
+          "vol": 2499842.0,
+          "turn": 1.96
+        }
+      ]
+    },
+    {
       "code": "SH688449",
       "name": "联芸科技",
       "sector": "半导体",
@@ -18222,176 +18384,6 @@
           "pct": 0.54,
           "vol": 191541.0,
           "turn": 2.9
-        }
-      ]
-    },
-    {
-      "code": "SH603032",
-      "name": "德新科技",
-      "sector": "专用设备",
-      "source_tag": "📈 业绩预增",
-      "note": "最新业绩预告：预增（预增 +96%~+154%）",
-      "price": 14.21,
-      "pre_close": 14.99,
-      "pct": -5.2,
-      "mv_yi": 33.1,
-      "float_mv_yi": 33.1,
-      "turnover": 5.2,
-      "pe_ttm": 41.38,
-      "year_high": 30.77,
-      "year_low": 12.41,
-      "drawdown_pct": -53.8,
-      "holder": {
-        "end_date": "2026-09-30",
-        "holder_num": 29294,
-        "ratio_pct": -12.32
-      },
-      "earnings": {
-        "name": "德新科技",
-        "predict_type": "预增",
-        "notice_date": "2026-10-15",
-        "amp_low": 96.17,
-        "amp_high": 154.41,
-        "is_positive": true,
-        "is_risk": false
-      },
-      "catalyst_ids": [
-        "cls_921433",
-        "cat_earnings_window"
-      ],
-      "catalyst_expired": false,
-      "signals": {
-        "trial": {
-          "on": false,
-          "detail": "近10日未检测到显著试盘回踩形态"
-        },
-        "ice": {
-          "on": false,
-          "detail": "回撤 53.8% / 8日振幅 15.2% / 近3日量能比 227%"
-        },
-        "lock": {
-          "on": true,
-          "detail": "最新股东户数环比 -12.32%（筹码集中）；近10日大盘下跌 3 次，逆势红盘/拒创新低 2 次"
-        },
-        "catalyst": {
-          "on": true,
-          "t_days": 0,
-          "event_id": "cls_921433",
-          "event_title": "商务部、海关总署公告2026年第63…",
-          "detail": "商务部、海关总署公告2026年第63…（2026-12-29，今日兑现）"
-        },
-        "risk": {
-          "on": false,
-          "label": "筹码安全",
-          "detail": "股东户数与业绩预告未见派发/暴雷风险"
-        }
-      },
-      "lit_count": 2,
-      "mini_bars": [
-        {
-          "date": "12-09",
-          "close": 13.84,
-          "pct": -1.49,
-          "vol": 27829.0,
-          "turn": 1.2
-        },
-        {
-          "date": "12-10",
-          "close": 14.16,
-          "pct": 2.31,
-          "vol": 43868.0,
-          "turn": 1.88
-        },
-        {
-          "date": "12-11",
-          "close": 14.2,
-          "pct": 0.28,
-          "vol": 29819.0,
-          "turn": 1.28
-        },
-        {
-          "date": "12-14",
-          "close": 14.14,
-          "pct": -0.42,
-          "vol": 30172.0,
-          "turn": 1.3
-        },
-        {
-          "date": "12-15",
-          "close": 14.38,
-          "pct": 1.7,
-          "vol": 51248.0,
-          "turn": 2.2
-        },
-        {
-          "date": "12-16",
-          "close": 14.49,
-          "pct": 0.76,
-          "vol": 45446.0,
-          "turn": 1.95
-        },
-        {
-          "date": "12-17",
-          "close": 14.5,
-          "pct": 0.07,
-          "vol": 33258.0,
-          "turn": 1.43
-        },
-        {
-          "date": "12-18",
-          "close": 14.33,
-          "pct": -1.17,
-          "vol": 36380.0,
-          "turn": 1.56
-        },
-        {
-          "date": "12-21",
-          "close": 14.55,
-          "pct": 1.54,
-          "vol": 27514.0,
-          "turn": 1.18
-        },
-        {
-          "date": "12-22",
-          "close": 14.45,
-          "pct": -0.69,
-          "vol": 32903.0,
-          "turn": 1.41
-        },
-        {
-          "date": "12-23",
-          "close": 14.16,
-          "pct": -2.01,
-          "vol": 34091.0,
-          "turn": 1.46
-        },
-        {
-          "date": "12-24",
-          "close": 14.21,
-          "pct": 0.35,
-          "vol": 23438.0,
-          "turn": 1.01
-        },
-        {
-          "date": "12-25",
-          "close": 14.5,
-          "pct": 2.04,
-          "vol": 92776.0,
-          "turn": 3.99
-        },
-        {
-          "date": "12-28",
-          "close": 14.99,
-          "pct": 3.38,
-          "vol": 116339.0,
-          "turn": 5.0
-        },
-        {
-          "date": "12-29",
-          "close": 14.21,
-          "pct": -5.2,
-          "vol": 121049.0,
-          "turn": 5.2
         }
       ]
     },
