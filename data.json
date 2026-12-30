@@ -1,18 +1,18 @@
 {
   "meta": {
-    "generated_at": "2026-12-30 22:30:54",
+    "generated_at": "2026-12-30 23:33:12",
     "trade_date": "2026-12-30",
     "mode": "full_market_scan",
-    "scanned_candidates": 401,
-    "qualified_smallcaps": 251,
+    "scanned_candidates": 440,
+    "qualified_smallcaps": 275,
     "total_stocks": 120,
     "channel_stats": {
       "holder_concentrated": 265,
       "earnings_positive": 120,
-      "org_surveys": 0,
+      "org_surveys": 45,
       "market_clist": 0
     },
-    "note": "全市场自动海选 401 只 → 深度扫描 251 只低市值股 → 精选 120 只"
+    "note": "全市场自动海选 440 只 → 深度扫描 275 只低市值股 → 精选 120 只"
   },
   "catalysts": [
     {
@@ -112,6 +112,168 @@
     }
   ],
   "stocks": [
+    {
+      "code": "SZ002516",
+      "name": "旷达科技",
+      "sector": "纺织",
+      "source_tag": "🔍 机构密调",
+      "note": "近期获 6 家机构密集调研",
+      "price": 5.27,
+      "pre_close": 5.45,
+      "pct": -3.3,
+      "mv_yi": 77.5,
+      "float_mv_yi": 76.9,
+      "turnover": 1.27,
+      "pe_ttm": 33.84,
+      "year_high": 7.28,
+      "year_low": 4.59,
+      "drawdown_pct": -27.6,
+      "holder": {
+        "end_date": "2026-09-30",
+        "holder_num": 39347,
+        "ratio_pct": 2.15
+      },
+      "earnings": null,
+      "catalyst_ids": [
+        "cls_919833",
+        "cls_920735"
+      ],
+      "catalyst_expired": false,
+      "signals": {
+        "trial": {
+          "on": true,
+          "detail": "7日前盘中冲高 +7.7%，随后 5 日缩量至 65% 回踩未破起涨点"
+        },
+        "ice": {
+          "on": true,
+          "detail": "距高点回撤 27.6%，近8日振幅 13.3%，近3日换手均 1.14%"
+        },
+        "lock": {
+          "on": true,
+          "detail": "近10日大盘下跌 3 次，逆势红盘/拒创新低 3 次"
+        },
+        "catalyst": {
+          "on": true,
+          "t_days": 2,
+          "event_id": "cls_919833",
+          "event_title": "自2027年1月1日起，小汽车、摩托…",
+          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-2天）"
+        },
+        "risk": {
+          "on": false,
+          "label": "筹码安全",
+          "detail": "股东户数与业绩预告未见派发/暴雷风险"
+        }
+      },
+      "lit_count": 4,
+      "mini_bars": [
+        {
+          "date": "12-10",
+          "close": 5.06,
+          "pct": 3.69,
+          "vol": 354714.0,
+          "turn": 2.43
+        },
+        {
+          "date": "12-11",
+          "close": 5.01,
+          "pct": -0.99,
+          "vol": 207698.0,
+          "turn": 1.42
+        },
+        {
+          "date": "12-14",
+          "close": 5.2,
+          "pct": 3.79,
+          "vol": 238288.0,
+          "turn": 1.63
+        },
+        {
+          "date": "12-15",
+          "close": 5.27,
+          "pct": 1.35,
+          "vol": 217720.0,
+          "turn": 1.49
+        },
+        {
+          "date": "12-16",
+          "close": 5.43,
+          "pct": 3.04,
+          "vol": 260718.0,
+          "turn": 1.79
+        },
+        {
+          "date": "12-17",
+          "close": 5.45,
+          "pct": 0.37,
+          "vol": 223758.0,
+          "turn": 1.53
+        },
+        {
+          "date": "12-18",
+          "close": 5.33,
+          "pct": -2.2,
+          "vol": 261059.0,
+          "turn": 1.79
+        },
+        {
+          "date": "12-21",
+          "close": 5.7,
+          "pct": 6.94,
+          "vol": 384982.0,
+          "turn": 2.64
+        },
+        {
+          "date": "12-22",
+          "close": 5.77,
+          "pct": 1.23,
+          "vol": 311899.0,
+          "turn": 2.14
+        },
+        {
+          "date": "12-23",
+          "close": 5.67,
+          "pct": -1.73,
+          "vol": 240467.0,
+          "turn": 1.65
+        },
+        {
+          "date": "12-24",
+          "close": 5.85,
+          "pct": 3.17,
+          "vol": 294675.0,
+          "turn": 2.02
+        },
+        {
+          "date": "12-25",
+          "close": 5.6,
+          "pct": -4.27,
+          "vol": 238241.0,
+          "turn": 1.63
+        },
+        {
+          "date": "12-28",
+          "close": 5.42,
+          "pct": -3.21,
+          "vol": 172496.0,
+          "turn": 1.18
+        },
+        {
+          "date": "12-29",
+          "close": 5.45,
+          "pct": 0.55,
+          "vol": 142332.0,
+          "turn": 0.98
+        },
+        {
+          "date": "12-30",
+          "close": 5.27,
+          "pct": -3.3,
+          "vol": 185160.0,
+          "turn": 1.27
+        }
+      ]
+    },
     {
       "code": "SZ300577",
       "name": "开润股份",
@@ -4868,6 +5030,167 @@
       ]
     },
     {
+      "code": "SZ300292",
+      "name": "吴通控股",
+      "sector": "通信设备",
+      "source_tag": "🔍 机构密调",
+      "note": "近期获 7 家机构密集调研",
+      "price": 3.7,
+      "pre_close": 3.76,
+      "pct": -1.6,
+      "mv_yi": 49.6,
+      "float_mv_yi": 41.4,
+      "turnover": 2.08,
+      "pe_ttm": 32.08,
+      "year_high": 7.34,
+      "year_low": 3.48,
+      "drawdown_pct": -49.6,
+      "holder": {
+        "end_date": "2026-11-30",
+        "holder_num": 77988,
+        "ratio_pct": -1.32
+      },
+      "earnings": null,
+      "catalyst_ids": [
+        "cls_920735"
+      ],
+      "catalyst_expired": false,
+      "signals": {
+        "trial": {
+          "on": false,
+          "detail": "近10日未检测到显著试盘回踩形态"
+        },
+        "ice": {
+          "on": true,
+          "detail": "距高点回撤 49.6%，近8日振幅 9.9%，近3日换手均 1.76%"
+        },
+        "lock": {
+          "on": true,
+          "detail": "最新股东户数环比 -1.32%（筹码集中）"
+        },
+        "catalyst": {
+          "on": true,
+          "t_days": 5,
+          "event_id": "cls_920735",
+          "event_title": "2027年消费电子展（CES）将于1…",
+          "detail": "2027年消费电子展（CES）将于1…（2027-01-06，T-5天）"
+        },
+        "risk": {
+          "on": false,
+          "label": "筹码安全",
+          "detail": "股东户数与业绩预告未见派发/暴雷风险"
+        }
+      },
+      "lit_count": 3,
+      "mini_bars": [
+        {
+          "date": "12-10",
+          "close": 3.94,
+          "pct": 1.03,
+          "vol": 278746.0,
+          "turn": 2.49
+        },
+        {
+          "date": "12-11",
+          "close": 3.93,
+          "pct": -0.25,
+          "vol": 221502.0,
+          "turn": 1.98
+        },
+        {
+          "date": "12-14",
+          "close": 3.94,
+          "pct": 0.25,
+          "vol": 216041.0,
+          "turn": 1.93
+        },
+        {
+          "date": "12-15",
+          "close": 3.88,
+          "pct": -1.52,
+          "vol": 192880.0,
+          "turn": 1.72
+        },
+        {
+          "date": "12-16",
+          "close": 3.86,
+          "pct": -0.52,
+          "vol": 195309.0,
+          "turn": 1.75
+        },
+        {
+          "date": "12-17",
+          "close": 3.88,
+          "pct": 0.52,
+          "vol": 189348.0,
+          "turn": 1.69
+        },
+        {
+          "date": "12-18",
+          "close": 3.86,
+          "pct": -0.52,
+          "vol": 196055.0,
+          "turn": 1.75
+        },
+        {
+          "date": "12-21",
+          "close": 3.96,
+          "pct": 2.59,
+          "vol": 248864.0,
+          "turn": 2.23
+        },
+        {
+          "date": "12-22",
+          "close": 3.87,
+          "pct": -2.27,
+          "vol": 244624.0,
+          "turn": 2.19
+        },
+        {
+          "date": "12-23",
+          "close": 3.77,
+          "pct": -2.58,
+          "vol": 200452.0,
+          "turn": 1.79
+        },
+        {
+          "date": "12-24",
+          "close": 3.8,
+          "pct": 0.8,
+          "vol": 144080.0,
+          "turn": 1.29
+        },
+        {
+          "date": "12-25",
+          "close": 3.68,
+          "pct": -3.16,
+          "vol": 182521.0,
+          "turn": 1.63
+        },
+        {
+          "date": "12-28",
+          "close": 3.67,
+          "pct": -0.27,
+          "vol": 168829.0,
+          "turn": 1.51
+        },
+        {
+          "date": "12-29",
+          "close": 3.76,
+          "pct": 2.45,
+          "vol": 189666.0,
+          "turn": 1.7
+        },
+        {
+          "date": "12-30",
+          "close": 3.7,
+          "pct": -1.6,
+          "vol": 232601.0,
+          "turn": 2.08
+        }
+      ]
+    },
+    {
       "code": "SZ001388",
       "name": "信通电子",
       "sector": "通信设备",
@@ -5034,7 +5357,7 @@
       "name": "安凯微",
       "sector": "半导体",
       "source_tag": "📈 业绩预增",
-      "note": "最新业绩预告：扭亏（预增 +176%~+182%）",
+      "note": "最新业绩预告：扭亏（预增 +176%~+182%）；近期获 8 家机构密集调研",
       "price": 11.35,
       "pre_close": 11.79,
       "pct": -3.73,
@@ -7306,6 +7629,167 @@
       ]
     },
     {
+      "code": "SZ300488",
+      "name": "恒锋工具",
+      "sector": "通用设备",
+      "source_tag": "🔍 机构密调",
+      "note": "近期获 25 家机构密集调研",
+      "price": 50.43,
+      "pre_close": 54.1,
+      "pct": -6.78,
+      "mv_yi": 96.4,
+      "float_mv_yi": 81.8,
+      "turnover": 12.05,
+      "pe_ttm": 43.32,
+      "year_high": 56.28,
+      "year_low": 25.5,
+      "drawdown_pct": -10.4,
+      "holder": {
+        "end_date": "2026-09-30",
+        "holder_num": 17122,
+        "ratio_pct": -8.46
+      },
+      "earnings": null,
+      "catalyst_ids": [
+        "cat_robot_mfg"
+      ],
+      "catalyst_expired": false,
+      "signals": {
+        "trial": {
+          "on": true,
+          "detail": "6日前盘中冲高 +15.3%，随后 5 日缩量至 85% 回踩未破起涨点"
+        },
+        "ice": {
+          "on": false,
+          "detail": "回撤 10.4% / 8日振幅 59.9% / 近3日量能比 179%"
+        },
+        "lock": {
+          "on": true,
+          "detail": "最新股东户数环比 -8.46%（筹码集中）；近10日大盘下跌 3 次，逆势红盘/拒创新低 3 次"
+        },
+        "catalyst": {
+          "on": true,
+          "t_days": 7,
+          "event_id": "cat_robot_mfg",
+          "event_title": "具身智能与高端制造峰会",
+          "detail": "具身智能与高端制造峰会（2027-01-08，T-7天）"
+        },
+        "risk": {
+          "on": false,
+          "label": "筹码安全",
+          "detail": "股东户数与业绩预告未见派发/暴雷风险"
+        }
+      },
+      "lit_count": 3,
+      "mini_bars": [
+        {
+          "date": "12-10",
+          "close": 32.76,
+          "pct": 0.24,
+          "vol": 40399.0,
+          "turn": 2.49
+        },
+        {
+          "date": "12-11",
+          "close": 33.12,
+          "pct": 1.1,
+          "vol": 38984.0,
+          "turn": 2.4
+        },
+        {
+          "date": "12-14",
+          "close": 33.63,
+          "pct": 1.54,
+          "vol": 40616.0,
+          "turn": 2.5
+        },
+        {
+          "date": "12-15",
+          "close": 35.18,
+          "pct": 4.61,
+          "vol": 76421.0,
+          "turn": 4.71
+        },
+        {
+          "date": "12-16",
+          "close": 35.03,
+          "pct": -0.43,
+          "vol": 51625.0,
+          "turn": 3.18
+        },
+        {
+          "date": "12-17",
+          "close": 36.18,
+          "pct": 3.28,
+          "vol": 75388.0,
+          "turn": 4.64
+        },
+        {
+          "date": "12-18",
+          "close": 34.78,
+          "pct": -3.87,
+          "vol": 62702.0,
+          "turn": 3.86
+        },
+        {
+          "date": "12-21",
+          "close": 38.42,
+          "pct": 10.47,
+          "vol": 133119.0,
+          "turn": 8.2
+        },
+        {
+          "date": "12-22",
+          "close": 41.7,
+          "pct": 8.54,
+          "vol": 231100.0,
+          "turn": 14.24
+        },
+        {
+          "date": "12-23",
+          "close": 40.46,
+          "pct": -2.97,
+          "vol": 117497.0,
+          "turn": 7.24
+        },
+        {
+          "date": "12-24",
+          "close": 48.21,
+          "pct": 19.15,
+          "vol": 251513.0,
+          "turn": 15.5
+        },
+        {
+          "date": "12-25",
+          "close": 48.55,
+          "pct": 0.71,
+          "vol": 213553.0,
+          "turn": 13.16
+        },
+        {
+          "date": "12-28",
+          "close": 52.6,
+          "pct": 8.34,
+          "vol": 224046.0,
+          "turn": 13.8
+        },
+        {
+          "date": "12-29",
+          "close": 54.1,
+          "pct": 2.85,
+          "vol": 172135.0,
+          "turn": 10.6
+        },
+        {
+          "date": "12-30",
+          "close": 50.43,
+          "pct": -6.78,
+          "vol": 195590.0,
+          "turn": 12.05
+        }
+      ]
+    },
+    {
       "code": "SH688106",
       "name": "金宏气体",
       "sector": "化学原料",
@@ -9144,6 +9628,165 @@
           "pct": -0.75,
           "vol": 44680.0,
           "turn": 2.95
+        }
+      ]
+    },
+    {
+      "code": "SZ002992",
+      "name": "宝明科技",
+      "sector": "电子设备制造",
+      "source_tag": "🔍 机构密调",
+      "note": "近期获 7 家机构密集调研",
+      "price": 29.32,
+      "pre_close": 31.69,
+      "pct": -7.48,
+      "mv_yi": 53.0,
+      "float_mv_yi": 46.4,
+      "turnover": 2.13,
+      "pe_ttm": -341.99,
+      "year_high": 58.2,
+      "year_low": 22.73,
+      "drawdown_pct": -49.6,
+      "holder": {
+        "end_date": "2026-09-30",
+        "holder_num": 14417,
+        "ratio_pct": 1.42
+      },
+      "earnings": null,
+      "catalyst_ids": [],
+      "catalyst_expired": false,
+      "signals": {
+        "trial": {
+          "on": true,
+          "detail": "7日前盘中冲高 +6.8%，随后 5 日缩量至 68% 回踩未破起涨点"
+        },
+        "ice": {
+          "on": true,
+          "detail": "距高点回撤 49.6%，近8日振幅 11.3%，近3日换手均 1.84%"
+        },
+        "lock": {
+          "on": true,
+          "detail": "近10日大盘下跌 3 次，逆势红盘/拒创新低 3 次"
+        },
+        "catalyst": {
+          "on": false,
+          "t_days": null,
+          "event_id": null,
+          "event_title": "",
+          "detail": "暂无未来15个交易日内明确催化匹配"
+        },
+        "risk": {
+          "on": false,
+          "label": "筹码安全",
+          "detail": "股东户数与业绩预告未见派发/暴雷风险"
+        }
+      },
+      "lit_count": 3,
+      "mini_bars": [
+        {
+          "date": "12-10",
+          "close": 26.31,
+          "pct": 1.04,
+          "vol": 14750.0,
+          "turn": 0.93
+        },
+        {
+          "date": "12-11",
+          "close": 26.27,
+          "pct": -0.15,
+          "vol": 11855.0,
+          "turn": 0.75
+        },
+        {
+          "date": "12-14",
+          "close": 28.9,
+          "pct": 10.01,
+          "vol": 35278.0,
+          "turn": 2.23
+        },
+        {
+          "date": "12-15",
+          "close": 29.9,
+          "pct": 3.46,
+          "vol": 78033.0,
+          "turn": 4.93
+        },
+        {
+          "date": "12-16",
+          "close": 30.0,
+          "pct": 0.33,
+          "vol": 53717.0,
+          "turn": 3.4
+        },
+        {
+          "date": "12-17",
+          "close": 30.22,
+          "pct": 0.73,
+          "vol": 46392.0,
+          "turn": 2.93
+        },
+        {
+          "date": "12-18",
+          "close": 29.83,
+          "pct": -1.29,
+          "vol": 31467.0,
+          "turn": 1.99
+        },
+        {
+          "date": "12-21",
+          "close": 31.29,
+          "pct": 4.89,
+          "vol": 40621.0,
+          "turn": 2.57
+        },
+        {
+          "date": "12-22",
+          "close": 31.59,
+          "pct": 0.96,
+          "vol": 26363.0,
+          "turn": 1.67
+        },
+        {
+          "date": "12-23",
+          "close": 30.17,
+          "pct": -4.5,
+          "vol": 22193.0,
+          "turn": 1.4
+        },
+        {
+          "date": "12-24",
+          "close": 31.84,
+          "pct": 5.54,
+          "vol": 34071.0,
+          "turn": 2.15
+        },
+        {
+          "date": "12-25",
+          "close": 30.15,
+          "pct": -5.31,
+          "vol": 26472.0,
+          "turn": 1.67
+        },
+        {
+          "date": "12-28",
+          "close": 31.61,
+          "pct": 4.84,
+          "vol": 28971.0,
+          "turn": 1.83
+        },
+        {
+          "date": "12-29",
+          "close": 31.69,
+          "pct": 0.25,
+          "vol": 24629.0,
+          "turn": 1.56
+        },
+        {
+          "date": "12-30",
+          "close": 29.32,
+          "pct": -7.48,
+          "vol": 33687.0,
+          "turn": 2.13
         }
       ]
     },
@@ -13696,6 +14339,167 @@
       ]
     },
     {
+      "code": "SZ301510",
+      "name": "固高科技",
+      "sector": "通用设备",
+      "source_tag": "🔍 机构密调",
+      "note": "近期获 10 家机构密集调研",
+      "price": 28.3,
+      "pre_close": 30.52,
+      "pct": -7.27,
+      "mv_yi": 114.5,
+      "float_mv_yi": 79.0,
+      "turnover": 6.97,
+      "pe_ttm": 67.81,
+      "year_high": 42.65,
+      "year_low": 22.14,
+      "drawdown_pct": -33.6,
+      "holder": {
+        "end_date": "2026-09-30",
+        "holder_num": 26278,
+        "ratio_pct": -2.84
+      },
+      "earnings": null,
+      "catalyst_ids": [
+        "cat_robot_mfg"
+      ],
+      "catalyst_expired": false,
+      "signals": {
+        "trial": {
+          "on": true,
+          "detail": "4日前盘中冲高 +8.5%，随后 4 日缩量至 77% 回踩未破起涨点"
+        },
+        "ice": {
+          "on": false,
+          "detail": "回撤 33.6% / 8日振幅 12.8% / 近3日量能比 129%"
+        },
+        "lock": {
+          "on": true,
+          "detail": "最新股东户数环比 -2.84%（筹码集中）；近10日大盘下跌 3 次，逆势红盘/拒创新低 2 次"
+        },
+        "catalyst": {
+          "on": true,
+          "t_days": 7,
+          "event_id": "cat_robot_mfg",
+          "event_title": "具身智能与高端制造峰会",
+          "detail": "具身智能与高端制造峰会（2027-01-08，T-7天）"
+        },
+        "risk": {
+          "on": false,
+          "label": "筹码安全",
+          "detail": "股东户数与业绩预告未见派发/暴雷风险"
+        }
+      },
+      "lit_count": 3,
+      "mini_bars": [
+        {
+          "date": "12-10",
+          "close": 27.1,
+          "pct": 1.38,
+          "vol": 113680.0,
+          "turn": 4.07
+        },
+        {
+          "date": "12-11",
+          "close": 26.66,
+          "pct": -1.62,
+          "vol": 84527.0,
+          "turn": 3.03
+        },
+        {
+          "date": "12-14",
+          "close": 26.8,
+          "pct": 0.53,
+          "vol": 77324.0,
+          "turn": 2.77
+        },
+        {
+          "date": "12-15",
+          "close": 27.63,
+          "pct": 3.1,
+          "vol": 121018.0,
+          "turn": 4.34
+        },
+        {
+          "date": "12-16",
+          "close": 29.14,
+          "pct": 5.47,
+          "vol": 236768.0,
+          "turn": 8.48
+        },
+        {
+          "date": "12-17",
+          "close": 28.99,
+          "pct": -0.51,
+          "vol": 150289.0,
+          "turn": 5.38
+        },
+        {
+          "date": "12-18",
+          "close": 28.25,
+          "pct": -2.55,
+          "vol": 101498.0,
+          "turn": 3.64
+        },
+        {
+          "date": "12-21",
+          "close": 28.58,
+          "pct": 1.17,
+          "vol": 110336.0,
+          "turn": 3.95
+        },
+        {
+          "date": "12-22",
+          "close": 28.45,
+          "pct": -0.45,
+          "vol": 103745.0,
+          "turn": 3.72
+        },
+        {
+          "date": "12-23",
+          "close": 27.69,
+          "pct": -2.67,
+          "vol": 89716.0,
+          "turn": 3.21
+        },
+        {
+          "date": "12-24",
+          "close": 29.9,
+          "pct": 7.98,
+          "vol": 200782.0,
+          "turn": 7.19
+        },
+        {
+          "date": "12-25",
+          "close": 28.99,
+          "pct": -3.04,
+          "vol": 130494.0,
+          "turn": 4.67
+        },
+        {
+          "date": "12-28",
+          "close": 28.4,
+          "pct": -2.04,
+          "vol": 102765.0,
+          "turn": 3.68
+        },
+        {
+          "date": "12-29",
+          "close": 30.52,
+          "pct": 7.46,
+          "vol": 188996.0,
+          "turn": 6.77
+        },
+        {
+          "date": "12-30",
+          "close": 28.3,
+          "pct": -7.27,
+          "vol": 194557.0,
+          "turn": 6.97
+        }
+      ]
+    },
+    {
       "code": "SH688257",
       "name": "新锐股份",
       "sector": "金属制品",
@@ -17446,524 +18250,29 @@
       ]
     },
     {
-      "code": "SZ002777",
-      "name": "久远银海",
-      "sector": "计算机软件",
-      "source_tag": "🧲 筹码骤降",
-      "note": "全市场自动海选发现 · 所属行业：计算机软件",
-      "price": 12.12,
-      "pre_close": 12.06,
-      "pct": 0.5,
-      "mv_yi": 49.5,
-      "float_mv_yi": 49.0,
-      "turnover": 4.25,
-      "pe_ttm": 71.82,
-      "year_high": 23.87,
-      "year_low": 10.01,
-      "drawdown_pct": -49.2,
-      "holder": {
-        "name": "久远银海",
-        "end_date": "2026-11-30",
-        "holder_num": 53082,
-        "ratio_pct": -5.39
-      },
-      "earnings": null,
-      "catalyst_ids": [
-        "cls_920735"
-      ],
-      "catalyst_expired": false,
-      "signals": {
-        "trial": {
-          "on": false,
-          "detail": "近10日未检测到显著试盘回踩形态"
-        },
-        "ice": {
-          "on": false,
-          "detail": "回撤 49.2% / 8日振幅 10.7% / 近3日量能比 148%"
-        },
-        "lock": {
-          "on": true,
-          "detail": "最新股东户数环比 -5.39%（筹码集中）；近10日大盘下跌 3 次，逆势红盘/拒创新低 3 次"
-        },
-        "catalyst": {
-          "on": true,
-          "t_days": 5,
-          "event_id": "cls_920735",
-          "event_title": "2027年消费电子展（CES）将于1…",
-          "detail": "2027年消费电子展（CES）将于1…（2027-01-06，T-5天）"
-        },
-        "risk": {
-          "on": false,
-          "label": "筹码安全",
-          "detail": "股东户数与业绩预告未见派发/暴雷风险"
-        }
-      },
-      "lit_count": 2,
-      "mini_bars": [
-        {
-          "date": "12-10",
-          "close": 11.8,
-          "pct": 1.64,
-          "vol": 67410.0,
-          "turn": 1.67
-        },
-        {
-          "date": "12-11",
-          "close": 11.77,
-          "pct": -0.25,
-          "vol": 53854.0,
-          "turn": 1.33
-        },
-        {
-          "date": "12-14",
-          "close": 11.68,
-          "pct": -0.76,
-          "vol": 64461.0,
-          "turn": 1.59
-        },
-        {
-          "date": "12-15",
-          "close": 11.5,
-          "pct": -1.54,
-          "vol": 45948.0,
-          "turn": 1.14
-        },
-        {
-          "date": "12-16",
-          "close": 11.45,
-          "pct": -0.43,
-          "vol": 41856.0,
-          "turn": 1.03
-        },
-        {
-          "date": "12-17",
-          "close": 11.67,
-          "pct": 1.92,
-          "vol": 61742.0,
-          "turn": 1.53
-        },
-        {
-          "date": "12-18",
-          "close": 11.8,
-          "pct": 1.11,
-          "vol": 67734.0,
-          "turn": 1.67
-        },
-        {
-          "date": "12-21",
-          "close": 12.26,
-          "pct": 3.9,
-          "vol": 134098.0,
-          "turn": 3.31
-        },
-        {
-          "date": "12-22",
-          "close": 11.98,
-          "pct": -2.28,
-          "vol": 84760.0,
-          "turn": 2.09
-        },
-        {
-          "date": "12-23",
-          "close": 11.78,
-          "pct": -1.67,
-          "vol": 59697.0,
-          "turn": 1.48
-        },
-        {
-          "date": "12-24",
-          "close": 11.89,
-          "pct": 0.93,
-          "vol": 49896.0,
-          "turn": 1.23
-        },
-        {
-          "date": "12-25",
-          "close": 11.73,
-          "pct": -1.35,
-          "vol": 55635.0,
-          "turn": 1.37
-        },
-        {
-          "date": "12-28",
-          "close": 11.58,
-          "pct": -1.28,
-          "vol": 62428.0,
-          "turn": 1.54
-        },
-        {
-          "date": "12-29",
-          "close": 12.06,
-          "pct": 4.15,
-          "vol": 107832.0,
-          "turn": 2.66
-        },
-        {
-          "date": "12-30",
-          "close": 12.12,
-          "pct": 0.5,
-          "vol": 171976.0,
-          "turn": 4.25
-        }
-      ]
-    },
-    {
-      "code": "SZ300561",
-      "name": "汇金科技",
-      "sector": "计算机软件",
-      "source_tag": "🧲 筹码骤降",
-      "note": "全市场自动海选发现 · 所属行业：计算机软件",
-      "price": 13.49,
-      "pre_close": 13.81,
-      "pct": -2.32,
-      "mv_yi": 44.3,
-      "float_mv_yi": 32.5,
-      "turnover": 6.63,
-      "pe_ttm": -132.25,
-      "year_high": 25.41,
-      "year_low": 10.67,
-      "drawdown_pct": -46.9,
-      "holder": {
-        "name": "汇金科技",
-        "end_date": "2026-12-10",
-        "holder_num": 43626,
-        "ratio_pct": -3.03
-      },
-      "earnings": null,
-      "catalyst_ids": [
-        "cls_920735"
-      ],
-      "catalyst_expired": false,
-      "signals": {
-        "trial": {
-          "on": false,
-          "detail": "近10日未检测到显著试盘回踩形态"
-        },
-        "ice": {
-          "on": false,
-          "detail": "回撤 46.9% / 8日振幅 14.7% / 近3日量能比 74%"
-        },
-        "lock": {
-          "on": true,
-          "detail": "最新股东户数环比 -3.03%（筹码集中）"
-        },
-        "catalyst": {
-          "on": true,
-          "t_days": 5,
-          "event_id": "cls_920735",
-          "event_title": "2027年消费电子展（CES）将于1…",
-          "detail": "2027年消费电子展（CES）将于1…（2027-01-06，T-5天）"
-        },
-        "risk": {
-          "on": false,
-          "label": "筹码安全",
-          "detail": "股东户数与业绩预告未见派发/暴雷风险"
-        }
-      },
-      "lit_count": 2,
-      "mini_bars": [
-        {
-          "date": "12-10",
-          "close": 17.21,
-          "pct": 1.0,
-          "vol": 262217.0,
-          "turn": 10.89
-        },
-        {
-          "date": "12-11",
-          "close": 16.16,
-          "pct": -6.1,
-          "vol": 276746.0,
-          "turn": 11.49
-        },
-        {
-          "date": "12-14",
-          "close": 15.27,
-          "pct": -5.51,
-          "vol": 255193.0,
-          "turn": 10.59
-        },
-        {
-          "date": "12-15",
-          "close": 14.99,
-          "pct": -1.83,
-          "vol": 191756.0,
-          "turn": 7.96
-        },
-        {
-          "date": "12-16",
-          "close": 15.06,
-          "pct": 0.47,
-          "vol": 143117.0,
-          "turn": 5.94
-        },
-        {
-          "date": "12-17",
-          "close": 15.09,
-          "pct": 0.2,
-          "vol": 141381.0,
-          "turn": 5.87
-        },
-        {
-          "date": "12-18",
-          "close": 14.55,
-          "pct": -3.58,
-          "vol": 169328.0,
-          "turn": 7.03
-        },
-        {
-          "date": "12-21",
-          "close": 15.1,
-          "pct": 3.78,
-          "vol": 167081.0,
-          "turn": 6.94
-        },
-        {
-          "date": "12-22",
-          "close": 14.59,
-          "pct": -3.38,
-          "vol": 132857.0,
-          "turn": 5.52
-        },
-        {
-          "date": "12-23",
-          "close": 14.4,
-          "pct": -1.3,
-          "vol": 128075.0,
-          "turn": 5.32
-        },
-        {
-          "date": "12-24",
-          "close": 14.25,
-          "pct": -1.04,
-          "vol": 121422.0,
-          "turn": 5.04
-        },
-        {
-          "date": "12-25",
-          "close": 14.21,
-          "pct": -0.28,
-          "vol": 174871.0,
-          "turn": 7.26
-        },
-        {
-          "date": "12-28",
-          "close": 13.45,
-          "pct": -5.35,
-          "vol": 173944.0,
-          "turn": 7.22
-        },
-        {
-          "date": "12-29",
-          "close": 13.81,
-          "pct": 2.68,
-          "vol": 146067.0,
-          "turn": 6.06
-        },
-        {
-          "date": "12-30",
-          "close": 13.49,
-          "pct": -2.32,
-          "vol": 159707.0,
-          "turn": 6.63
-        }
-      ]
-    },
-    {
-      "code": "SZ002376",
-      "name": "新北洋",
-      "sector": "计算机硬件",
-      "source_tag": "🧲 筹码+预增",
-      "note": "最新业绩预告：略增",
-      "price": 5.65,
-      "pre_close": 5.98,
-      "pct": -5.52,
-      "mv_yi": 45.8,
-      "float_mv_yi": 44.5,
-      "turnover": 4.94,
-      "pe_ttm": 48.77,
-      "year_high": 8.36,
-      "year_low": 5.44,
-      "drawdown_pct": -32.4,
-      "holder": {
-        "name": "新北洋",
-        "end_date": "2026-11-30",
-        "holder_num": 51520,
-        "ratio_pct": -27.71
-      },
-      "earnings": {
-        "name": "新北洋",
-        "predict_type": "略增",
-        "notice_date": "2026-10-15",
-        "amp_low": null,
-        "amp_high": null,
-        "is_positive": true,
-        "is_risk": false
-      },
-      "catalyst_ids": [
-        "cls_920735",
-        "cat_earnings_window"
-      ],
-      "catalyst_expired": false,
-      "signals": {
-        "trial": {
-          "on": false,
-          "detail": "近10日未检测到显著试盘回踩形态"
-        },
-        "ice": {
-          "on": false,
-          "detail": "回撤 32.4% / 8日振幅 9.4% / 近3日量能比 150%"
-        },
-        "lock": {
-          "on": true,
-          "detail": "最新股东户数环比 -27.71%（筹码集中）；近10日大盘下跌 3 次，逆势红盘/拒创新低 2 次"
-        },
-        "catalyst": {
-          "on": true,
-          "t_days": 5,
-          "event_id": "cls_920735",
-          "event_title": "2027年消费电子展（CES）将于1…",
-          "detail": "2027年消费电子展（CES）将于1…（2027-01-06，T-5天）"
-        },
-        "risk": {
-          "on": false,
-          "label": "筹码安全",
-          "detail": "股东户数与业绩预告未见派发/暴雷风险"
-        }
-      },
-      "lit_count": 2,
-      "mini_bars": [
-        {
-          "date": "12-10",
-          "close": 5.88,
-          "pct": 1.2,
-          "vol": 158964.0,
-          "turn": 2.02
-        },
-        {
-          "date": "12-11",
-          "close": 5.94,
-          "pct": 1.02,
-          "vol": 182791.0,
-          "turn": 2.32
-        },
-        {
-          "date": "12-14",
-          "close": 5.95,
-          "pct": 0.17,
-          "vol": 162302.0,
-          "turn": 2.06
-        },
-        {
-          "date": "12-15",
-          "close": 5.86,
-          "pct": -1.51,
-          "vol": 149977.0,
-          "turn": 1.9
-        },
-        {
-          "date": "12-16",
-          "close": 5.88,
-          "pct": 0.34,
-          "vol": 174650.0,
-          "turn": 2.22
-        },
-        {
-          "date": "12-17",
-          "close": 5.95,
-          "pct": 1.19,
-          "vol": 227595.0,
-          "turn": 2.89
-        },
-        {
-          "date": "12-18",
-          "close": 5.93,
-          "pct": -0.34,
-          "vol": 276970.0,
-          "turn": 3.51
-        },
-        {
-          "date": "12-21",
-          "close": 6.05,
-          "pct": 2.02,
-          "vol": 249874.0,
-          "turn": 3.17
-        },
-        {
-          "date": "12-22",
-          "close": 5.9,
-          "pct": -2.48,
-          "vol": 206262.0,
-          "turn": 2.62
-        },
-        {
-          "date": "12-23",
-          "close": 5.78,
-          "pct": -2.03,
-          "vol": 164534.0,
-          "turn": 2.09
-        },
-        {
-          "date": "12-24",
-          "close": 6.03,
-          "pct": 4.33,
-          "vol": 310459.0,
-          "turn": 3.94
-        },
-        {
-          "date": "12-25",
-          "close": 5.78,
-          "pct": -4.15,
-          "vol": 287262.0,
-          "turn": 3.64
-        },
-        {
-          "date": "12-28",
-          "close": 5.8,
-          "pct": 0.35,
-          "vol": 309249.0,
-          "turn": 3.92
-        },
-        {
-          "date": "12-29",
-          "close": 5.98,
-          "pct": 3.1,
-          "vol": 358561.0,
-          "turn": 4.55
-        },
-        {
-          "date": "12-30",
-          "close": 5.65,
-          "pct": -5.52,
-          "vol": 389354.0,
-          "turn": 4.94
-        }
-      ]
-    },
-    {
-      "code": "SZ002639",
-      "name": "雪人集团",
-      "sector": "通用设备",
-      "source_tag": "⭐ 主线观察",
-      "note": "温控压缩机题材弹性标的，注意业绩成色",
-      "price": 10.74,
-      "pre_close": 11.15,
-      "pct": -3.68,
-      "mv_yi": 83.7,
-      "float_mv_yi": 70.9,
-      "turnover": 3.67,
-      "pe_ttm": -319.21,
-      "year_high": 29.21,
-      "year_low": 10.48,
-      "drawdown_pct": -63.2,
+      "code": "SH688790",
+      "name": "昂瑞微-UW",
+      "sector": "半导体",
+      "source_tag": "🔍 机构密调",
+      "note": "近期获 14 家机构密集调研",
+      "price": 57.62,
+      "pre_close": 59.4,
+      "pct": -3.0,
+      "mv_yi": 57.4,
+      "float_mv_yi": 42.0,
+      "turnover": 1.51,
+      "pe_ttm": -52.75,
+      "year_high": 179.6,
+      "year_low": 55.0,
+      "drawdown_pct": -67.9,
       "holder": {
         "end_date": "2026-09-30",
-        "holder_num": 197525,
-        "ratio_pct": 0.36
+        "holder_num": 10653,
+        "ratio_pct": 2.66
       },
       "earnings": null,
       "catalyst_ids": [
-        "cat_robot_mfg"
+        "cls_920735"
       ],
       "catalyst_expired": false,
       "signals": {
@@ -17973,7 +18282,7 @@
         },
         "ice": {
           "on": true,
-          "detail": "距高点回撤 63.2%，近8日振幅 16.4%，近3日换手均 3.14%"
+          "detail": "距高点回撤 67.9%，近8日振幅 14.9%，近3日换手均 1.99%"
         },
         "lock": {
           "on": false,
@@ -17981,10 +18290,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 7,
-          "event_id": "cat_robot_mfg",
-          "event_title": "具身智能与高端制造峰会",
-          "detail": "具身智能与高端制造峰会（2027-01-08，T-7天）"
+          "t_days": 5,
+          "event_id": "cls_920735",
+          "event_title": "2027年消费电子展（CES）将于1…",
+          "detail": "2027年消费电子展（CES）将于1…（2027-01-06，T-5天）"
         },
         "risk": {
           "on": false,
@@ -17996,440 +18305,108 @@
       "mini_bars": [
         {
           "date": "12-10",
-          "close": 12.57,
-          "pct": 2.53,
-          "vol": 530984.0,
-          "turn": 8.03
+          "close": 69.36,
+          "pct": 2.91,
+          "vol": 1648900.0,
+          "turn": 2.26
         },
         {
           "date": "12-11",
-          "close": 12.74,
-          "pct": 1.35,
-          "vol": 577793.0,
-          "turn": 8.74
+          "close": 68.72,
+          "pct": -0.92,
+          "vol": 1183343.0,
+          "turn": 1.62
         },
         {
           "date": "12-14",
-          "close": 13.03,
-          "pct": 2.28,
-          "vol": 699865.0,
-          "turn": 10.59
+          "close": 66.75,
+          "pct": -2.87,
+          "vol": 817693.0,
+          "turn": 1.12
         },
         {
           "date": "12-15",
-          "close": 12.5,
-          "pct": -4.07,
-          "vol": 490297.0,
-          "turn": 7.42
+          "close": 65.88,
+          "pct": -1.3,
+          "vol": 794810.0,
+          "turn": 1.09
         },
         {
           "date": "12-16",
-          "close": 12.18,
-          "pct": -2.56,
-          "vol": 366823.0,
-          "turn": 5.55
+          "close": 63.43,
+          "pct": -3.72,
+          "vol": 2640670.0,
+          "turn": 3.61
         },
         {
           "date": "12-17",
-          "close": 12.19,
-          "pct": 0.08,
-          "vol": 263546.0,
-          "turn": 3.99
-        },
-        {
-          "date": "12-18",
-          "close": 12.11,
-          "pct": -0.66,
-          "vol": 333637.0,
-          "turn": 5.05
-        },
-        {
-          "date": "12-21",
-          "close": 12.18,
+          "close": 63.8,
           "pct": 0.58,
-          "vol": 271749.0,
-          "turn": 4.11
-        },
-        {
-          "date": "12-22",
-          "close": 12.04,
-          "pct": -1.15,
-          "vol": 367059.0,
-          "turn": 5.55
-        },
-        {
-          "date": "12-23",
-          "close": 11.59,
-          "pct": -3.74,
-          "vol": 320409.0,
-          "turn": 4.85
-        },
-        {
-          "date": "12-24",
-          "close": 11.43,
-          "pct": -1.38,
-          "vol": 215784.0,
-          "turn": 3.26
-        },
-        {
-          "date": "12-25",
-          "close": 10.96,
-          "pct": -4.11,
-          "vol": 260859.0,
-          "turn": 3.95
-        },
-        {
-          "date": "12-28",
-          "close": 11.09,
-          "pct": 1.19,
-          "vol": 188213.0,
-          "turn": 2.85
-        },
-        {
-          "date": "12-29",
-          "close": 11.15,
-          "pct": 0.54,
-          "vol": 191541.0,
-          "turn": 2.9
-        },
-        {
-          "date": "12-30",
-          "close": 10.74,
-          "pct": -3.68,
-          "vol": 242594.0,
-          "turn": 3.67
-        }
-      ]
-    },
-    {
-      "code": "SH603032",
-      "name": "德新科技",
-      "sector": "专用设备",
-      "source_tag": "📈 业绩预增",
-      "note": "最新业绩预告：预增（预增 +96%~+154%）",
-      "price": 14.04,
-      "pre_close": 14.21,
-      "pct": -1.2,
-      "mv_yi": 32.7,
-      "float_mv_yi": 32.7,
-      "turnover": 4.6,
-      "pe_ttm": 40.88,
-      "year_high": 30.77,
-      "year_low": 12.41,
-      "drawdown_pct": -54.4,
-      "holder": {
-        "end_date": "2026-09-30",
-        "holder_num": 29294,
-        "ratio_pct": -12.32
-      },
-      "earnings": {
-        "name": "德新科技",
-        "predict_type": "预增",
-        "notice_date": "2026-10-15",
-        "amp_low": 96.17,
-        "amp_high": 154.41,
-        "is_positive": true,
-        "is_risk": false
-      },
-      "catalyst_ids": [
-        "cat_robot_mfg",
-        "cat_earnings_window"
-      ],
-      "catalyst_expired": false,
-      "signals": {
-        "trial": {
-          "on": false,
-          "detail": "近10日未检测到显著试盘回踩形态"
-        },
-        "ice": {
-          "on": false,
-          "detail": "回撤 54.4% / 8日振幅 15.8% / 近3日量能比 223%"
-        },
-        "lock": {
-          "on": true,
-          "detail": "最新股东户数环比 -12.32%（筹码集中）；近10日大盘下跌 3 次，逆势红盘/拒创新低 2 次"
-        },
-        "catalyst": {
-          "on": true,
-          "t_days": 7,
-          "event_id": "cat_robot_mfg",
-          "event_title": "具身智能与高端制造峰会",
-          "detail": "具身智能与高端制造峰会（2027-01-08，T-7天）"
-        },
-        "risk": {
-          "on": false,
-          "label": "筹码安全",
-          "detail": "股东户数与业绩预告未见派发/暴雷风险"
-        }
-      },
-      "lit_count": 2,
-      "mini_bars": [
-        {
-          "date": "12-10",
-          "close": 14.16,
-          "pct": 2.31,
-          "vol": 43868.0,
-          "turn": 1.88
-        },
-        {
-          "date": "12-11",
-          "close": 14.2,
-          "pct": 0.28,
-          "vol": 29819.0,
-          "turn": 1.28
-        },
-        {
-          "date": "12-14",
-          "close": 14.14,
-          "pct": -0.42,
-          "vol": 30172.0,
-          "turn": 1.3
-        },
-        {
-          "date": "12-15",
-          "close": 14.38,
-          "pct": 1.7,
-          "vol": 51248.0,
-          "turn": 2.2
-        },
-        {
-          "date": "12-16",
-          "close": 14.49,
-          "pct": 0.76,
-          "vol": 45446.0,
-          "turn": 1.95
-        },
-        {
-          "date": "12-17",
-          "close": 14.5,
-          "pct": 0.07,
-          "vol": 33258.0,
-          "turn": 1.43
+          "vol": 1722240.0,
+          "turn": 2.36
         },
         {
           "date": "12-18",
-          "close": 14.33,
-          "pct": -1.17,
-          "vol": 36380.0,
-          "turn": 1.56
+          "close": 61.77,
+          "pct": -3.18,
+          "vol": 1573586.0,
+          "turn": 2.15
         },
         {
           "date": "12-21",
-          "close": 14.55,
-          "pct": 1.54,
-          "vol": 27514.0,
-          "turn": 1.18
+          "close": 62.1,
+          "pct": 0.53,
+          "vol": 2033884.0,
+          "turn": 2.78
         },
         {
           "date": "12-22",
-          "close": 14.45,
-          "pct": -0.69,
-          "vol": 32903.0,
-          "turn": 1.41
+          "close": 59.11,
+          "pct": -4.81,
+          "vol": 1764370.0,
+          "turn": 2.41
         },
         {
           "date": "12-23",
-          "close": 14.16,
-          "pct": -2.01,
-          "vol": 34091.0,
-          "turn": 1.46
+          "close": 56.55,
+          "pct": -4.33,
+          "vol": 1514829.0,
+          "turn": 2.07
         },
         {
           "date": "12-24",
-          "close": 14.21,
-          "pct": 0.35,
-          "vol": 23438.0,
-          "turn": 1.01
+          "close": 58.44,
+          "pct": 3.34,
+          "vol": 1882714.0,
+          "turn": 2.58
         },
         {
           "date": "12-25",
-          "close": 14.5,
-          "pct": 2.04,
-          "vol": 92776.0,
-          "turn": 3.99
+          "close": 56.39,
+          "pct": -3.51,
+          "vol": 1440942.0,
+          "turn": 1.97
         },
         {
           "date": "12-28",
-          "close": 14.99,
-          "pct": 3.38,
-          "vol": 116339.0,
-          "turn": 5.0
+          "close": 57.58,
+          "pct": 2.11,
+          "vol": 1589068.0,
+          "turn": 2.17
         },
         {
           "date": "12-29",
-          "close": 14.21,
-          "pct": -5.2,
-          "vol": 121049.0,
-          "turn": 5.2
+          "close": 59.4,
+          "pct": 3.16,
+          "vol": 1673919.0,
+          "turn": 2.29
         },
         {
           "date": "12-30",
-          "close": 14.04,
-          "pct": -1.2,
-          "vol": 107057.0,
-          "turn": 4.6
-        }
-      ]
-    },
-    {
-      "code": "SZ000530",
-      "name": "冰山冷热",
-      "sector": "通用设备",
-      "source_tag": "🧲 筹码骤降",
-      "note": "全市场自动海选发现 · 所属行业：通用设备",
-      "price": 7.89,
-      "pre_close": 8.46,
-      "pct": -6.74,
-      "mv_yi": 66.5,
-      "float_mv_yi": 47.4,
-      "turnover": 11.47,
-      "pe_ttm": 203.61,
-      "year_high": 16.88,
-      "year_low": 4.47,
-      "drawdown_pct": -53.3,
-      "holder": {
-        "name": "冰山冷热",
-        "end_date": "2026-12-10",
-        "holder_num": 131637,
-        "ratio_pct": -42.83
-      },
-      "earnings": null,
-      "catalyst_ids": [
-        "cat_robot_mfg"
-      ],
-      "catalyst_expired": false,
-      "signals": {
-        "trial": {
-          "on": false,
-          "detail": "近10日未检测到显著试盘回踩形态"
-        },
-        "ice": {
-          "on": false,
-          "detail": "回撤 53.3% / 8日振幅 38.9% / 近3日量能比 42%"
-        },
-        "lock": {
-          "on": true,
-          "detail": "最新股东户数环比 -42.83%（筹码集中）"
-        },
-        "catalyst": {
-          "on": true,
-          "t_days": 7,
-          "event_id": "cat_robot_mfg",
-          "event_title": "具身智能与高端制造峰会",
-          "detail": "具身智能与高端制造峰会（2027-01-08，T-7天）"
-        },
-        "risk": {
-          "on": false,
-          "label": "筹码安全",
-          "detail": "股东户数与业绩预告未见派发/暴雷风险"
-        }
-      },
-      "lit_count": 2,
-      "mini_bars": [
-        {
-          "date": "12-10",
-          "close": 11.72,
-          "pct": 10.05,
-          "vol": 1976225.0,
-          "turn": 32.92
-        },
-        {
-          "date": "12-11",
-          "close": 12.89,
-          "pct": 9.98,
-          "vol": 1085889.0,
-          "turn": 18.09
-        },
-        {
-          "date": "12-14",
-          "close": 13.74,
-          "pct": 6.59,
-          "vol": 2869146.0,
-          "turn": 47.79
-        },
-        {
-          "date": "12-15",
-          "close": 12.37,
-          "pct": -9.97,
-          "vol": 1853256.0,
-          "turn": 30.87
-        },
-        {
-          "date": "12-16",
-          "close": 11.13,
-          "pct": -10.02,
-          "vol": 688869.0,
-          "turn": 11.48
-        },
-        {
-          "date": "12-17",
-          "close": 10.2,
-          "pct": -8.36,
-          "vol": 2035827.0,
-          "turn": 33.91
-        },
-        {
-          "date": "12-18",
-          "close": 10.36,
-          "pct": 1.57,
-          "vol": 1696252.0,
-          "turn": 28.26
-        },
-        {
-          "date": "12-21",
-          "close": 10.59,
-          "pct": 2.22,
-          "vol": 1386733.0,
-          "turn": 23.1
-        },
-        {
-          "date": "12-22",
-          "close": 9.72,
-          "pct": -8.22,
-          "vol": 1371338.0,
-          "turn": 22.84
-        },
-        {
-          "date": "12-23",
-          "close": 9.74,
-          "pct": 0.21,
-          "vol": 1130137.0,
-          "turn": 18.83
-        },
-        {
-          "date": "12-24",
-          "close": 9.25,
-          "pct": -5.03,
-          "vol": 1055256.0,
-          "turn": 17.58
-        },
-        {
-          "date": "12-25",
-          "close": 8.55,
-          "pct": -7.57,
-          "vol": 1071963.0,
-          "turn": 17.86
-        },
-        {
-          "date": "12-28",
-          "close": 8.36,
-          "pct": -2.22,
-          "vol": 601382.0,
-          "turn": 10.02
-        },
-        {
-          "date": "12-29",
-          "close": 8.46,
-          "pct": 1.2,
-          "vol": 573124.0,
-          "turn": 9.55
-        },
-        {
-          "date": "12-30",
-          "close": 7.89,
-          "pct": -6.74,
-          "vol": 688554.0,
-          "turn": 11.47
+          "close": 57.62,
+          "pct": -3.0,
+          "vol": 1103964.0,
+          "turn": 1.51
         }
       ]
     },
@@ -19446,38 +19423,30 @@
       ]
     },
     {
-      "code": "SZ002322",
-      "name": "理工能科",
-      "sector": "计算机软件",
-      "source_tag": "📈 业绩预增",
-      "note": "最新业绩预告：预增",
-      "price": 12.6,
-      "pre_close": 12.9,
-      "pct": -2.33,
-      "mv_yi": 46.1,
-      "float_mv_yi": 44.3,
-      "turnover": 2.19,
-      "pe_ttm": 16.21,
-      "year_high": 14.93,
-      "year_low": 9.09,
-      "drawdown_pct": -15.6,
+      "code": "SH603402",
+      "name": "陕西旅游",
+      "sector": "休闲服务",
+      "source_tag": "🔍 机构密调",
+      "note": "近期获 7 家机构密集调研",
+      "price": 46.49,
+      "pre_close": 47.98,
+      "pct": -3.11,
+      "mv_yi": 46.7,
+      "float_mv_yi": 11.7,
+      "turnover": 4.07,
+      "pe_ttm": 19.71,
+      "year_high": 146.15,
+      "year_low": 43.67,
+      "drawdown_pct": -68.2,
       "holder": {
         "end_date": "2026-09-30",
-        "holder_num": 25494,
-        "ratio_pct": 14.04
+        "holder_num": 14584,
+        "ratio_pct": 24.58
       },
-      "earnings": {
-        "name": "理工能科",
-        "predict_type": "预增",
-        "notice_date": "2026-10-13",
-        "amp_low": null,
-        "amp_high": null,
-        "is_positive": true,
-        "is_risk": false
-      },
+      "earnings": null,
       "catalyst_ids": [
-        "cls_920735",
-        "cat_earnings_window"
+        "cls_919833",
+        "cls_920735"
       ],
       "catalyst_expired": false,
       "signals": {
@@ -19486,12 +19455,173 @@
           "detail": "近10日未检测到显著试盘回踩形态"
         },
         "ice": {
-          "on": false,
-          "detail": "回撤 15.6% / 8日振幅 12.8% / 近3日量能比 108%"
+          "on": true,
+          "detail": "距高点回撤 68.2%，近8日振幅 11.3%，近3日换手均 3.90%"
         },
         "lock": {
+          "on": false,
+          "detail": "未触发逆势抗跌或筹码集中信号"
+        },
+        "catalyst": {
           "on": true,
-          "detail": "近10日大盘下跌 3 次，逆势红盘/拒创新低 3 次"
+          "t_days": 2,
+          "event_id": "cls_919833",
+          "event_title": "自2027年1月1日起，小汽车、摩托…",
+          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-2天）"
+        },
+        "risk": {
+          "on": true,
+          "label": "股东户数单期大增 +24.58%",
+          "detail": "股东户数单期大增 +24.58%"
+        }
+      },
+      "lit_count": 2,
+      "mini_bars": [
+        {
+          "date": "12-10",
+          "close": 56.99,
+          "pct": 9.93,
+          "vol": 59414.0,
+          "turn": 23.65
+        },
+        {
+          "date": "12-11",
+          "close": 55.28,
+          "pct": -3.0,
+          "vol": 51966.0,
+          "turn": 20.69
+        },
+        {
+          "date": "12-14",
+          "close": 53.1,
+          "pct": -3.94,
+          "vol": 43048.0,
+          "turn": 17.14
+        },
+        {
+          "date": "12-15",
+          "close": 51.59,
+          "pct": -2.84,
+          "vol": 29464.0,
+          "turn": 11.73
+        },
+        {
+          "date": "12-16",
+          "close": 49.18,
+          "pct": -4.67,
+          "vol": 23687.0,
+          "turn": 9.43
+        },
+        {
+          "date": "12-17",
+          "close": 49.84,
+          "pct": 1.34,
+          "vol": 19565.0,
+          "turn": 7.79
+        },
+        {
+          "date": "12-18",
+          "close": 49.98,
+          "pct": 0.28,
+          "vol": 22025.0,
+          "turn": 8.77
+        },
+        {
+          "date": "12-21",
+          "close": 50.79,
+          "pct": 1.62,
+          "vol": 15939.0,
+          "turn": 6.35
+        },
+        {
+          "date": "12-22",
+          "close": 49.7,
+          "pct": -2.15,
+          "vol": 12791.0,
+          "turn": 5.09
+        },
+        {
+          "date": "12-23",
+          "close": 48.17,
+          "pct": -3.08,
+          "vol": 14415.0,
+          "turn": 5.74
+        },
+        {
+          "date": "12-24",
+          "close": 48.0,
+          "pct": -0.35,
+          "vol": 8677.0,
+          "turn": 3.45
+        },
+        {
+          "date": "12-25",
+          "close": 47.42,
+          "pct": -1.21,
+          "vol": 9920.0,
+          "turn": 3.95
+        },
+        {
+          "date": "12-28",
+          "close": 46.37,
+          "pct": -2.21,
+          "vol": 8245.0,
+          "turn": 3.28
+        },
+        {
+          "date": "12-29",
+          "close": 47.98,
+          "pct": 3.47,
+          "vol": 10955.0,
+          "turn": 4.36
+        },
+        {
+          "date": "12-30",
+          "close": 46.49,
+          "pct": -3.11,
+          "vol": 10224.0,
+          "turn": 4.07
+        }
+      ]
+    },
+    {
+      "code": "SH600936",
+      "name": "北投科技",
+      "sector": "计算机软件",
+      "source_tag": "🔍 机构密调",
+      "note": "近期获 3 家机构密集调研",
+      "price": 2.88,
+      "pre_close": 2.91,
+      "pct": -1.03,
+      "mv_yi": 48.1,
+      "float_mv_yi": 48.1,
+      "turnover": 1.49,
+      "pe_ttm": -1230.3,
+      "year_high": 6.66,
+      "year_low": 2.82,
+      "drawdown_pct": -56.8,
+      "holder": {
+        "end_date": "2026-09-30",
+        "holder_num": 68426,
+        "ratio_pct": 13.66
+      },
+      "earnings": null,
+      "catalyst_ids": [
+        "cls_920735"
+      ],
+      "catalyst_expired": false,
+      "signals": {
+        "trial": {
+          "on": false,
+          "detail": "近10日未检测到显著试盘回踩形态"
+        },
+        "ice": {
+          "on": true,
+          "detail": "距高点回撤 56.8%，近8日振幅 17.7%，近3日换手均 1.43%"
+        },
+        "lock": {
+          "on": false,
+          "detail": "未触发逆势抗跌或筹码集中信号"
         },
         "catalyst": {
           "on": true,
@@ -19502,285 +19632,116 @@
         },
         "risk": {
           "on": true,
-          "label": "股东户数单期大增 +14.04%",
-          "detail": "股东户数单期大增 +14.04%"
+          "label": "股东户数单期大增 +13.66%",
+          "detail": "股东户数单期大增 +13.66%"
         }
       },
       "lit_count": 2,
       "mini_bars": [
         {
           "date": "12-10",
-          "close": 13.36,
-          "pct": 1.67,
-          "vol": 78621.0,
-          "turn": 2.24
+          "close": 3.41,
+          "pct": 1.49,
+          "vol": 284144.0,
+          "turn": 1.7
         },
         {
           "date": "12-11",
-          "close": 13.44,
-          "pct": 0.6,
-          "vol": 71517.0,
-          "turn": 2.04
+          "close": 3.41,
+          "pct": 0.0,
+          "vol": 314089.0,
+          "turn": 1.88
         },
         {
           "date": "12-14",
-          "close": 13.74,
-          "pct": 2.23,
-          "vol": 117630.0,
-          "turn": 3.35
-        },
-        {
-          "date": "12-15",
-          "close": 13.95,
-          "pct": 1.53,
-          "vol": 110968.0,
-          "turn": 3.16
-        },
-        {
-          "date": "12-16",
-          "close": 13.8,
-          "pct": -1.08,
-          "vol": 76710.0,
-          "turn": 2.18
-        },
-        {
-          "date": "12-17",
-          "close": 13.66,
-          "pct": -1.01,
-          "vol": 78965.0,
-          "turn": 2.25
-        },
-        {
-          "date": "12-18",
-          "close": 13.61,
-          "pct": -0.37,
-          "vol": 81159.0,
-          "turn": 2.31
-        },
-        {
-          "date": "12-21",
-          "close": 13.78,
-          "pct": 1.25,
-          "vol": 75094.0,
-          "turn": 2.14
-        },
-        {
-          "date": "12-22",
-          "close": 13.85,
-          "pct": 0.51,
-          "vol": 77539.0,
-          "turn": 2.21
-        },
-        {
-          "date": "12-23",
-          "close": 13.82,
-          "pct": -0.22,
-          "vol": 57108.0,
+          "close": 3.42,
+          "pct": 0.29,
+          "vol": 271289.0,
           "turn": 1.63
         },
         {
-          "date": "12-24",
-          "close": 13.91,
-          "pct": 0.65,
-          "vol": 51477.0,
-          "turn": 1.47
-        },
-        {
-          "date": "12-25",
-          "close": 13.6,
-          "pct": -2.23,
-          "vol": 73830.0,
-          "turn": 2.1
-        },
-        {
-          "date": "12-28",
-          "close": 12.85,
-          "pct": -5.51,
-          "vol": 131750.0,
-          "turn": 3.75
-        },
-        {
-          "date": "12-29",
-          "close": 12.9,
-          "pct": 0.39,
-          "vol": 64439.0,
-          "turn": 1.83
-        },
-        {
-          "date": "12-30",
-          "close": 12.6,
-          "pct": -2.33,
-          "vol": 76924.0,
-          "turn": 2.19
-        }
-      ]
-    },
-    {
-      "code": "SH603826",
-      "name": "坤彩科技",
-      "sector": "化学制品",
-      "source_tag": "📈 业绩预增",
-      "note": "最新业绩预告：预增（预增 +188%~+242%）",
-      "price": 11.39,
-      "pre_close": 11.69,
-      "pct": -2.57,
-      "mv_yi": 97.0,
-      "float_mv_yi": 97.0,
-      "turnover": 1.95,
-      "pe_ttm": 411.62,
-      "year_high": 29.11,
-      "year_low": 9.92,
-      "drawdown_pct": -60.9,
-      "holder": {
-        "end_date": "2026-09-30",
-        "holder_num": 27080,
-        "ratio_pct": 56.43
-      },
-      "earnings": {
-        "name": "坤彩科技",
-        "predict_type": "预增",
-        "notice_date": "2026-10-13",
-        "amp_low": 188.21,
-        "amp_high": 242.25,
-        "is_positive": true,
-        "is_risk": false
-      },
-      "catalyst_ids": [
-        "cat_earnings_window"
-      ],
-      "catalyst_expired": false,
-      "signals": {
-        "trial": {
-          "on": false,
-          "detail": "近10日未检测到显著试盘回踩形态"
-        },
-        "ice": {
-          "on": true,
-          "detail": "距高点回撤 60.9%，近8日振幅 16.7%，近3日换手均 2.39%"
-        },
-        "lock": {
-          "on": false,
-          "detail": "未触发逆势抗跌或筹码集中信号"
-        },
-        "catalyst": {
-          "on": true,
-          "t_days": 8,
-          "event_id": "cat_earnings_window",
-          "event_title": "年报预增窗口",
-          "detail": "年报预增窗口（2027-01-11，T-8天）"
-        },
-        "risk": {
-          "on": true,
-          "label": "股东户数单期大增 +56.43%",
-          "detail": "股东户数单期大增 +56.43%"
-        }
-      },
-      "lit_count": 2,
-      "mini_bars": [
-        {
-          "date": "12-10",
-          "close": 10.92,
-          "pct": 1.39,
-          "vol": 42873.0,
-          "turn": 0.5
-        },
-        {
-          "date": "12-11",
-          "close": 10.89,
-          "pct": -0.27,
-          "vol": 44155.0,
-          "turn": 0.52
-        },
-        {
-          "date": "12-14",
-          "close": 11.3,
-          "pct": 3.76,
-          "vol": 92339.0,
-          "turn": 1.08
-        },
-        {
           "date": "12-15",
-          "close": 11.18,
-          "pct": -1.06,
-          "vol": 60802.0,
-          "turn": 0.71
+          "close": 3.41,
+          "pct": -0.29,
+          "vol": 216352.0,
+          "turn": 1.3
         },
         {
           "date": "12-16",
-          "close": 11.14,
-          "pct": -0.36,
-          "vol": 44761.0,
-          "turn": 0.52
+          "close": 3.3,
+          "pct": -3.23,
+          "vol": 349855.0,
+          "turn": 2.1
         },
         {
           "date": "12-17",
-          "close": 11.1,
-          "pct": -0.36,
-          "vol": 50431.0,
-          "turn": 0.59
+          "close": 3.23,
+          "pct": -2.12,
+          "vol": 280223.0,
+          "turn": 1.68
         },
         {
           "date": "12-18",
-          "close": 10.9,
-          "pct": -1.8,
-          "vol": 49087.0,
-          "turn": 0.57
+          "close": 3.22,
+          "pct": -0.31,
+          "vol": 320738.0,
+          "turn": 1.92
         },
         {
           "date": "12-21",
-          "close": 11.07,
-          "pct": 1.56,
-          "vol": 46449.0,
-          "turn": 0.54
+          "close": 3.31,
+          "pct": 2.8,
+          "vol": 295247.0,
+          "turn": 1.77
         },
         {
           "date": "12-22",
-          "close": 10.85,
-          "pct": -1.99,
-          "vol": 41266.0,
-          "turn": 0.48
+          "close": 3.16,
+          "pct": -4.53,
+          "vol": 374952.0,
+          "turn": 2.25
         },
         {
           "date": "12-23",
-          "close": 10.52,
-          "pct": -3.04,
-          "vol": 43003.0,
-          "turn": 0.5
+          "close": 3.09,
+          "pct": -2.22,
+          "vol": 205513.0,
+          "turn": 1.23
         },
         {
           "date": "12-24",
-          "close": 10.46,
-          "pct": -0.57,
-          "vol": 36288.0,
-          "turn": 0.43
+          "close": 3.09,
+          "pct": 0.0,
+          "vol": 148600.0,
+          "turn": 0.89
         },
         {
           "date": "12-25",
-          "close": 10.46,
-          "pct": 0.0,
-          "vol": 91953.0,
-          "turn": 1.08
+          "close": 2.99,
+          "pct": -3.24,
+          "vol": 216985.0,
+          "turn": 1.3
         },
         {
           "date": "12-28",
-          "close": 11.51,
-          "pct": 10.04,
-          "vol": 172275.0,
-          "turn": 2.02
+          "close": 2.95,
+          "pct": -1.34,
+          "vol": 203098.0,
+          "turn": 1.22
         },
         {
           "date": "12-29",
-          "close": 11.69,
-          "pct": 1.56,
-          "vol": 273947.0,
-          "turn": 3.21
+          "close": 2.91,
+          "pct": -1.36,
+          "vol": 263704.0,
+          "turn": 1.58
         },
         {
           "date": "12-30",
-          "close": 11.39,
-          "pct": -2.57,
-          "vol": 166480.0,
-          "turn": 1.95
+          "close": 2.88,
+          "pct": -1.03,
+          "vol": 248690.0,
+          "turn": 1.49
         }
       ]
     }
