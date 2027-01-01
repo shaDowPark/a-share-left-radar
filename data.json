@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-31 23:43:11",
-    "trade_date": "2026-12-31",
+    "generated_at": "2027-01-01 10:50:08",
+    "trade_date": "2027-01-01",
     "mode": "full_market_scan",
     "scanned_candidates": 423,
-    "qualified_smallcaps": 264,
+    "qualified_smallcaps": 262,
     "total_stocks": 120,
     "channel_stats": {
       "holder_concentrated": 266,
@@ -12,13 +12,13 @@
       "org_surveys": 22,
       "market_clist": 0
     },
-    "note": "全市场自动海选 423 只 → 深度扫描 264 只低市值股 → 精选 120 只"
+    "note": "全市场自动海选 423 只 → 深度扫描 262 只低市值股 → 精选 120 只"
   },
   "catalysts": [
     {
       "id": "cat_earnings_window",
       "title": "年报预增窗口",
-      "date": "2027-01-12",
+      "date": "2027-01-13",
       "category": "业绩窗口",
       "desc": "业绩预喜密集披露窗口，优先盯低位高增细分小盘龙头",
       "themes": [
@@ -39,7 +39,7 @@
       ],
       "source": "财联社日历",
       "star": 5,
-      "t_days": 1
+      "t_days": 0
     },
     {
       "id": "cls_920737",
@@ -53,7 +53,7 @@
       ],
       "source": "财联社日历",
       "star": 5,
-      "t_days": 1
+      "t_days": 0
     },
     {
       "id": "cls_921436",
@@ -67,7 +67,7 @@
       ],
       "source": "财联社日历",
       "star": 5,
-      "t_days": 1
+      "t_days": 0
     },
     {
       "id": "cls_922278",
@@ -82,7 +82,7 @@
       ],
       "source": "财联社日历",
       "star": 5,
-      "t_days": 2
+      "t_days": 1
     },
     {
       "id": "cls_921226",
@@ -96,7 +96,7 @@
       ],
       "source": "财联社日历",
       "star": 5,
-      "t_days": 5
+      "t_days": 4
     }
   ],
   "stocks": [
@@ -142,10 +142,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_921436",
           "event_title": "国家市场监督管理总局、国家标准委发布…",
-          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，T-1天）"
+          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -304,10 +304,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_919833",
           "event_title": "自2027年1月1日起，小汽车、摩托…",
-          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-1天）"
+          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -474,10 +474,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -646,7 +646,7 @@
           "t_days": 8,
           "event_id": "cat_earnings_window",
           "event_title": "年报预增窗口",
-          "detail": "年报预增窗口（2027-01-12，T-8天）"
+          "detail": "年报预增窗口（2027-01-13，T-8天）"
         },
         "risk": {
           "on": false,
@@ -815,7 +815,7 @@
           "t_days": 8,
           "event_id": "cat_earnings_window",
           "event_title": "年报预增窗口",
-          "detail": "年报预增窗口（2027-01-12，T-8天）"
+          "detail": "年报预增窗口（2027-01-13，T-8天）"
         },
         "risk": {
           "on": false,
@@ -984,7 +984,7 @@
           "t_days": 8,
           "event_id": "cat_earnings_window",
           "event_title": "年报预增窗口",
-          "detail": "年报预增窗口（2027-01-12，T-8天）"
+          "detail": "年报预增窗口（2027-01-13，T-8天）"
         },
         "risk": {
           "on": false,
@@ -1153,7 +1153,7 @@
           "t_days": 8,
           "event_id": "cat_earnings_window",
           "event_title": "年报预增窗口",
-          "detail": "年报预增窗口（2027-01-12，T-8天）"
+          "detail": "年报预增窗口（2027-01-13，T-8天）"
         },
         "risk": {
           "on": false,
@@ -1312,10 +1312,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_920737",
           "event_title": "国家医疗保障局办公室印发《创新药等新…",
-          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，T-1天）"
+          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -1483,10 +1483,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -1644,10 +1644,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -1806,10 +1806,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -1968,10 +1968,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_921436",
           "event_title": "国家市场监督管理总局、国家标准委发布…",
-          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，T-1天）"
+          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -2129,10 +2129,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_921436",
           "event_title": "国家市场监督管理总局、国家标准委发布…",
-          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，T-1天）"
+          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -2291,10 +2291,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_920737",
           "event_title": "国家医疗保障局办公室印发《创新药等新…",
-          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，T-1天）"
+          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -2453,10 +2453,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_919833",
           "event_title": "自2027年1月1日起，小汽车、摩托…",
-          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-1天）"
+          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -2615,10 +2615,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_921436",
           "event_title": "国家市场监督管理总局、国家标准委发布…",
-          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，T-1天）"
+          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -2776,10 +2776,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_920737",
           "event_title": "国家医疗保障局办公室印发《创新药等新…",
-          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，T-1天）"
+          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -2938,10 +2938,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_920737",
           "event_title": "国家医疗保障局办公室印发《创新药等新…",
-          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，T-1天）"
+          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -3100,10 +3100,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_920737",
           "event_title": "国家医疗保障局办公室印发《创新药等新…",
-          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，T-1天）"
+          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -3262,10 +3262,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_921436",
           "event_title": "国家市场监督管理总局、国家标准委发布…",
-          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，T-1天）"
+          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -3424,10 +3424,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_920737",
           "event_title": "国家医疗保障局办公室印发《创新药等新…",
-          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，T-1天）"
+          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -3586,10 +3586,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_921436",
           "event_title": "国家市场监督管理总局、国家标准委发布…",
-          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，T-1天）"
+          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -3756,10 +3756,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_921436",
           "event_title": "国家市场监督管理总局、国家标准委发布…",
-          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，T-1天）"
+          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -3918,10 +3918,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_919833",
           "event_title": "自2027年1月1日起，小汽车、摩托…",
-          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-1天）"
+          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -4080,10 +4080,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_919833",
           "event_title": "自2027年1月1日起，小汽车、摩托…",
-          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-1天）"
+          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -4242,10 +4242,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -4404,10 +4404,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -4566,10 +4566,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -4728,10 +4728,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -4889,10 +4889,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -5059,10 +5059,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -5221,10 +5221,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -5383,10 +5383,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -5545,10 +5545,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -5707,10 +5707,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -5869,10 +5869,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -6003,7 +6003,7 @@
       "turnover": 0.85,
       "pe_ttm": 301.75,
       "year_high": 46.78,
-      "year_low": 12.01,
+      "year_low": 12.58,
       "drawdown_pct": -51.5,
       "holder": {
         "name": "华瑞股份",
@@ -6031,10 +6031,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -6192,10 +6192,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -6354,10 +6354,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -6516,10 +6516,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -6678,10 +6678,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -6840,10 +6840,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -7002,10 +7002,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -7164,10 +7164,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -7326,10 +7326,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -7488,10 +7488,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 5,
+          "t_days": 4,
           "event_id": "cls_921226",
           "event_title": "2027北京国际商业航天展览会将于1…",
-          "detail": "2027北京国际商业航天展览会将于1…（2027-01-07，T-5天）"
+          "detail": "2027北京国际商业航天展览会将于1…（2027-01-07，T-4天）"
         },
         "risk": {
           "on": false,
@@ -7660,7 +7660,7 @@
           "t_days": 8,
           "event_id": "cat_earnings_window",
           "event_title": "年报预增窗口",
-          "detail": "年报预增窗口（2027-01-12，T-8天）"
+          "detail": "年报预增窗口（2027-01-13，T-8天）"
         },
         "risk": {
           "on": false,
@@ -7830,7 +7830,7 @@
           "t_days": 8,
           "event_id": "cat_earnings_window",
           "event_title": "年报预增窗口",
-          "detail": "年报预增窗口（2027-01-12，T-8天）"
+          "detail": "年报预增窗口（2027-01-13，T-8天）"
         },
         "risk": {
           "on": false,
@@ -7999,7 +7999,7 @@
           "t_days": 8,
           "event_id": "cat_earnings_window",
           "event_title": "年报预增窗口",
-          "detail": "年报预增窗口（2027-01-12，T-8天）"
+          "detail": "年报预增窗口（2027-01-13，T-8天）"
         },
         "risk": {
           "on": false,
@@ -8168,7 +8168,7 @@
           "t_days": 8,
           "event_id": "cat_earnings_window",
           "event_title": "年报预增窗口",
-          "detail": "年报预增窗口（2027-01-12，T-8天）"
+          "detail": "年报预增窗口（2027-01-13，T-8天）"
         },
         "risk": {
           "on": false,
@@ -8299,7 +8299,7 @@
       "turnover": 1.62,
       "pe_ttm": 19.02,
       "year_high": 29.23,
-      "year_low": 12.38,
+      "year_low": 13.69,
       "drawdown_pct": -46.6,
       "holder": {
         "end_date": "2026-09-30",
@@ -8337,7 +8337,7 @@
           "t_days": 8,
           "event_id": "cat_earnings_window",
           "event_title": "年报预增窗口",
-          "detail": "年报预增窗口（2027-01-12，T-8天）"
+          "detail": "年报预增窗口（2027-01-13，T-8天）"
         },
         "risk": {
           "on": false,
@@ -8506,7 +8506,7 @@
           "t_days": 8,
           "event_id": "cat_earnings_window",
           "event_title": "年报预增窗口",
-          "detail": "年报预增窗口（2027-01-12，T-8天）"
+          "detail": "年报预增窗口（2027-01-13，T-8天）"
         },
         "risk": {
           "on": false,
@@ -8675,7 +8675,7 @@
           "t_days": 8,
           "event_id": "cat_earnings_window",
           "event_title": "年报预增窗口",
-          "detail": "年报预增窗口（2027-01-12，T-8天）"
+          "detail": "年报预增窗口（2027-01-13，T-8天）"
         },
         "risk": {
           "on": false,
@@ -9954,10 +9954,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_920737",
           "event_title": "国家医疗保障局办公室印发《创新药等新…",
-          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，T-1天）"
+          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -10124,10 +10124,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_921436",
           "event_title": "国家市场监督管理总局、国家标准委发布…",
-          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，T-1天）"
+          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -10286,10 +10286,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_919833",
           "event_title": "自2027年1月1日起，小汽车、摩托…",
-          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-1天）"
+          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -10448,10 +10448,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_919833",
           "event_title": "自2027年1月1日起，小汽车、摩托…",
-          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-1天）"
+          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -10610,10 +10610,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_919833",
           "event_title": "自2027年1月1日起，小汽车、摩托…",
-          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-1天）"
+          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -10772,10 +10772,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_921436",
           "event_title": "国家市场监督管理总局、国家标准委发布…",
-          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，T-1天）"
+          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -10933,10 +10933,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_921436",
           "event_title": "国家市场监督管理总局、国家标准委发布…",
-          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，T-1天）"
+          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -11095,10 +11095,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_920737",
           "event_title": "国家医疗保障局办公室印发《创新药等新…",
-          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，T-1天）"
+          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -11265,10 +11265,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_919833",
           "event_title": "自2027年1月1日起，小汽车、摩托…",
-          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-1天）"
+          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -11427,10 +11427,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_919833",
           "event_title": "自2027年1月1日起，小汽车、摩托…",
-          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-1天）"
+          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -11589,10 +11589,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_919833",
           "event_title": "自2027年1月1日起，小汽车、摩托…",
-          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-1天）"
+          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -11751,10 +11751,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_920737",
           "event_title": "国家医疗保障局办公室印发《创新药等新…",
-          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，T-1天）"
+          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -11913,10 +11913,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -12075,10 +12075,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -12237,10 +12237,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -12398,10 +12398,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -12560,10 +12560,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -12722,10 +12722,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -12884,10 +12884,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -13046,10 +13046,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -13208,10 +13208,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -13329,167 +13329,6 @@
       ]
     },
     {
-      "code": "SZ300188",
-      "name": "国投智能",
-      "sector": "计算机软件",
-      "source_tag": "🔍 机构密调",
-      "note": "近期获 6 家机构密集调研",
-      "price": 13.52,
-      "pre_close": 12.22,
-      "pct": 10.64,
-      "mv_yi": 116.2,
-      "float_mv_yi": 115.7,
-      "turnover": 10.39,
-      "pe_ttm": -15.25,
-      "year_high": 17.78,
-      "year_low": 8.8,
-      "drawdown_pct": -24.0,
-      "holder": {
-        "end_date": "2026-12-18",
-        "holder_num": 42656,
-        "ratio_pct": 0.97
-      },
-      "earnings": null,
-      "catalyst_ids": [
-        "cls_922278"
-      ],
-      "catalyst_expired": false,
-      "signals": {
-        "trial": {
-          "on": true,
-          "detail": "8日前盘中冲高 +7.7%，随后 5 日缩量至 72% 回踩未破起涨点"
-        },
-        "ice": {
-          "on": false,
-          "detail": "回撤 24.0% / 8日振幅 25.8% / 近3日量能比 237%"
-        },
-        "lock": {
-          "on": true,
-          "detail": "近10日大盘下跌 3 次，逆势红盘/拒创新低 3 次"
-        },
-        "catalyst": {
-          "on": true,
-          "t_days": 2,
-          "event_id": "cls_922278",
-          "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
-        },
-        "risk": {
-          "on": false,
-          "label": "筹码安全",
-          "detail": "股东户数与业绩预告未见派发/暴雷风险"
-        }
-      },
-      "lit_count": 3,
-      "mini_bars": [
-        {
-          "date": "12-11",
-          "close": 10.62,
-          "pct": -3.28,
-          "vol": 190123.0,
-          "turn": 2.22
-        },
-        {
-          "date": "12-14",
-          "close": 10.59,
-          "pct": -0.28,
-          "vol": 138555.0,
-          "turn": 1.62
-        },
-        {
-          "date": "12-15",
-          "close": 10.45,
-          "pct": -1.32,
-          "vol": 101573.0,
-          "turn": 1.19
-        },
-        {
-          "date": "12-16",
-          "close": 10.64,
-          "pct": 1.82,
-          "vol": 102056.0,
-          "turn": 1.19
-        },
-        {
-          "date": "12-17",
-          "close": 10.96,
-          "pct": 3.01,
-          "vol": 176978.0,
-          "turn": 2.07
-        },
-        {
-          "date": "12-18",
-          "close": 11.0,
-          "pct": 0.36,
-          "vol": 155361.0,
-          "turn": 1.82
-        },
-        {
-          "date": "12-21",
-          "close": 11.75,
-          "pct": 6.82,
-          "vol": 344191.0,
-          "turn": 4.02
-        },
-        {
-          "date": "12-22",
-          "close": 11.32,
-          "pct": -3.66,
-          "vol": 234707.0,
-          "turn": 2.74
-        },
-        {
-          "date": "12-23",
-          "close": 10.98,
-          "pct": -3.0,
-          "vol": 130579.0,
-          "turn": 1.53
-        },
-        {
-          "date": "12-24",
-          "close": 11.28,
-          "pct": 2.73,
-          "vol": 174393.0,
-          "turn": 2.04
-        },
-        {
-          "date": "12-25",
-          "close": 11.8,
-          "pct": 4.61,
-          "vol": 401995.0,
-          "turn": 4.7
-        },
-        {
-          "date": "12-28",
-          "close": 11.51,
-          "pct": -2.46,
-          "vol": 303970.0,
-          "turn": 3.55
-        },
-        {
-          "date": "12-29",
-          "close": 12.14,
-          "pct": 5.47,
-          "vol": 439189.0,
-          "turn": 5.13
-        },
-        {
-          "date": "12-30",
-          "close": 12.22,
-          "pct": 0.66,
-          "vol": 492059.0,
-          "turn": 5.75
-        },
-        {
-          "date": "12-31",
-          "close": 13.52,
-          "pct": 10.64,
-          "vol": 889082.0,
-          "turn": 10.39
-        }
-      ]
-    },
-    {
       "code": "SH688257",
       "name": "新锐股份",
       "sector": "金属制品",
@@ -13541,7 +13380,7 @@
           "t_days": 8,
           "event_id": "cat_earnings_window",
           "event_title": "年报预增窗口",
-          "detail": "年报预增窗口（2027-01-12，T-8天）"
+          "detail": "年报预增窗口（2027-01-13，T-8天）"
         },
         "risk": {
           "on": false,
@@ -13710,7 +13549,7 @@
           "t_days": 8,
           "event_id": "cat_earnings_window",
           "event_title": "年报预增窗口",
-          "detail": "年报预增窗口（2027-01-12，T-8天）"
+          "detail": "年报预增窗口（2027-01-13，T-8天）"
         },
         "risk": {
           "on": false,
@@ -13879,7 +13718,7 @@
           "t_days": 8,
           "event_id": "cat_earnings_window",
           "event_title": "年报预增窗口",
-          "detail": "年报预增窗口（2027-01-12，T-8天）"
+          "detail": "年报预增窗口（2027-01-13，T-8天）"
         },
         "risk": {
           "on": false,
@@ -14358,10 +14197,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_921436",
           "event_title": "国家市场监督管理总局、国家标准委发布…",
-          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，T-1天）"
+          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -14520,10 +14359,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_921436",
           "event_title": "国家市场监督管理总局、国家标准委发布…",
-          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，T-1天）"
+          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -14682,10 +14521,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_919833",
           "event_title": "自2027年1月1日起，小汽车、摩托…",
-          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-1天）"
+          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -14844,10 +14683,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_919833",
           "event_title": "自2027年1月1日起，小汽车、摩托…",
-          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-1天）"
+          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -15006,10 +14845,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_920737",
           "event_title": "国家医疗保障局办公室印发《创新药等新…",
-          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，T-1天）"
+          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -15168,10 +15007,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_920737",
           "event_title": "国家医疗保障局办公室印发《创新药等新…",
-          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，T-1天）"
+          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -15330,10 +15169,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_921436",
           "event_title": "国家市场监督管理总局、国家标准委发布…",
-          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，T-1天）"
+          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -15492,10 +15331,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_921436",
           "event_title": "国家市场监督管理总局、国家标准委发布…",
-          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，T-1天）"
+          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -15654,10 +15493,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_919833",
           "event_title": "自2027年1月1日起，小汽车、摩托…",
-          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-1天）"
+          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -15816,10 +15655,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_919833",
           "event_title": "自2027年1月1日起，小汽车、摩托…",
-          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-1天）"
+          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -15978,10 +15817,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_919833",
           "event_title": "自2027年1月1日起，小汽车、摩托…",
-          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-1天）"
+          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -16141,10 +15980,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_919833",
           "event_title": "自2027年1月1日起，小汽车、摩托…",
-          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-1天）"
+          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -16303,10 +16142,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_921436",
           "event_title": "国家市场监督管理总局、国家标准委发布…",
-          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，T-1天）"
+          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -16465,10 +16304,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_919833",
           "event_title": "自2027年1月1日起，小汽车、摩托…",
-          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-1天）"
+          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -16627,10 +16466,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_920737",
           "event_title": "国家医疗保障局办公室印发《创新药等新…",
-          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，T-1天）"
+          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -16797,10 +16636,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_921436",
           "event_title": "国家市场监督管理总局、国家标准委发布…",
-          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，T-1天）"
+          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -16959,10 +16798,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_920737",
           "event_title": "国家医疗保障局办公室印发《创新药等新…",
-          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，T-1天）"
+          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -17130,10 +16969,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_920737",
           "event_title": "国家医疗保障局办公室印发《创新药等新…",
-          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，T-1天）"
+          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -17292,10 +17131,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_919833",
           "event_title": "自2027年1月1日起，小汽车、摩托…",
-          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-1天）"
+          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -17454,10 +17293,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_921436",
           "event_title": "国家市场监督管理总局、国家标准委发布…",
-          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，T-1天）"
+          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": false,
@@ -17575,167 +17414,6 @@
       ]
     },
     {
-      "code": "SH603889",
-      "name": "新澳股份",
-      "sector": "纺织",
-      "source_tag": "🔍 机构密调",
-      "note": "近期获 17 家机构密集调研",
-      "price": 7.35,
-      "pre_close": 7.31,
-      "pct": 0.55,
-      "mv_yi": 69.8,
-      "float_mv_yi": 69.8,
-      "turnover": 1.22,
-      "pe_ttm": 12.17,
-      "year_high": 7.7,
-      "year_low": 5.02,
-      "drawdown_pct": -4.5,
-      "holder": {
-        "end_date": "2026-09-30",
-        "holder_num": 15992,
-        "ratio_pct": 1.02
-      },
-      "earnings": null,
-      "catalyst_ids": [
-        "cls_919833"
-      ],
-      "catalyst_expired": false,
-      "signals": {
-        "trial": {
-          "on": false,
-          "detail": "近10日未检测到显著试盘回踩形态"
-        },
-        "ice": {
-          "on": false,
-          "detail": "回撤 4.5% / 8日振幅 4.6% / 近3日量能比 68%"
-        },
-        "lock": {
-          "on": true,
-          "detail": "近10日大盘下跌 3 次，逆势红盘/拒创新低 2 次"
-        },
-        "catalyst": {
-          "on": true,
-          "t_days": 1,
-          "event_id": "cls_919833",
-          "event_title": "自2027年1月1日起，小汽车、摩托…",
-          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-1天）"
-        },
-        "risk": {
-          "on": false,
-          "label": "筹码安全",
-          "detail": "股东户数与业绩预告未见派发/暴雷风险"
-        }
-      },
-      "lit_count": 2,
-      "mini_bars": [
-        {
-          "date": "12-11",
-          "close": 7.18,
-          "pct": 5.74,
-          "vol": 274154.0,
-          "turn": 2.88
-        },
-        {
-          "date": "12-14",
-          "close": 7.47,
-          "pct": 4.04,
-          "vol": 354216.0,
-          "turn": 3.72
-        },
-        {
-          "date": "12-15",
-          "close": 7.59,
-          "pct": 1.61,
-          "vol": 260804.0,
-          "turn": 2.74
-        },
-        {
-          "date": "12-16",
-          "close": 7.3,
-          "pct": -3.82,
-          "vol": 279840.0,
-          "turn": 2.94
-        },
-        {
-          "date": "12-17",
-          "close": 7.32,
-          "pct": 0.27,
-          "vol": 146311.0,
-          "turn": 1.54
-        },
-        {
-          "date": "12-18",
-          "close": 7.38,
-          "pct": 0.82,
-          "vol": 110986.0,
-          "turn": 1.17
-        },
-        {
-          "date": "12-21",
-          "close": 7.43,
-          "pct": 0.68,
-          "vol": 111976.0,
-          "turn": 1.18
-        },
-        {
-          "date": "12-22",
-          "close": 7.37,
-          "pct": -0.81,
-          "vol": 78909.0,
-          "turn": 0.83
-        },
-        {
-          "date": "12-23",
-          "close": 7.37,
-          "pct": 0.0,
-          "vol": 69441.0,
-          "turn": 0.73
-        },
-        {
-          "date": "12-24",
-          "close": 7.25,
-          "pct": -1.63,
-          "vol": 111563.0,
-          "turn": 1.17
-        },
-        {
-          "date": "12-25",
-          "close": 7.17,
-          "pct": -1.1,
-          "vol": 105673.0,
-          "turn": 1.11
-        },
-        {
-          "date": "12-28",
-          "close": 7.23,
-          "pct": 0.84,
-          "vol": 93524.0,
-          "turn": 0.98
-        },
-        {
-          "date": "12-29",
-          "close": 7.24,
-          "pct": 0.14,
-          "vol": 75585.0,
-          "turn": 0.79
-        },
-        {
-          "date": "12-30",
-          "close": 7.31,
-          "pct": 0.97,
-          "vol": 123461.0,
-          "turn": 1.3
-        },
-        {
-          "date": "12-31",
-          "close": 7.35,
-          "pct": 0.55,
-          "vol": 116129.0,
-          "turn": 1.22
-        }
-      ]
-    },
-    {
       "code": "SH688661",
       "name": "和林微纳",
       "sector": "电子元件",
@@ -17777,10 +17455,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -17939,10 +17617,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -18100,10 +17778,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -18270,10 +17948,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 2,
+          "t_days": 1,
           "event_id": "cls_922278",
           "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
         },
         "risk": {
           "on": false,
@@ -18391,6 +18069,330 @@
       ]
     },
     {
+      "code": "SZ000530",
+      "name": "冰山冷热",
+      "sector": "通用设备",
+      "source_tag": "🧲 筹码骤降",
+      "note": "全市场自动海选发现 · 所属行业：通用设备",
+      "price": 8.0,
+      "pre_close": 7.89,
+      "pct": 1.39,
+      "mv_yi": 67.5,
+      "float_mv_yi": 48.0,
+      "turnover": 8.51,
+      "pe_ttm": 206.45,
+      "year_high": 16.88,
+      "year_low": 4.47,
+      "drawdown_pct": -52.6,
+      "holder": {
+        "name": "冰山冷热",
+        "end_date": "2026-12-10",
+        "holder_num": 131637,
+        "ratio_pct": -42.83
+      },
+      "earnings": null,
+      "catalyst_ids": [
+        "cls_922278"
+      ],
+      "catalyst_expired": false,
+      "signals": {
+        "trial": {
+          "on": false,
+          "detail": "近10日未检测到显著试盘回踩形态"
+        },
+        "ice": {
+          "on": false,
+          "detail": "回撤 52.6% / 8日振幅 35.4% / 近3日量能比 43%"
+        },
+        "lock": {
+          "on": true,
+          "detail": "最新股东户数环比 -42.83%（筹码集中）"
+        },
+        "catalyst": {
+          "on": true,
+          "t_days": 1,
+          "event_id": "cls_922278",
+          "event_title": "FFR“四核全智”AI机器人生态发布…",
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
+        },
+        "risk": {
+          "on": false,
+          "label": "筹码安全",
+          "detail": "股东户数与业绩预告未见派发/暴雷风险"
+        }
+      },
+      "lit_count": 2,
+      "mini_bars": [
+        {
+          "date": "12-11",
+          "close": 12.89,
+          "pct": 9.98,
+          "vol": 1085889.0,
+          "turn": 18.09
+        },
+        {
+          "date": "12-14",
+          "close": 13.74,
+          "pct": 6.59,
+          "vol": 2869146.0,
+          "turn": 47.79
+        },
+        {
+          "date": "12-15",
+          "close": 12.37,
+          "pct": -9.97,
+          "vol": 1853256.0,
+          "turn": 30.87
+        },
+        {
+          "date": "12-16",
+          "close": 11.13,
+          "pct": -10.02,
+          "vol": 688869.0,
+          "turn": 11.47
+        },
+        {
+          "date": "12-17",
+          "close": 10.2,
+          "pct": -8.36,
+          "vol": 2035827.0,
+          "turn": 33.91
+        },
+        {
+          "date": "12-18",
+          "close": 10.36,
+          "pct": 1.57,
+          "vol": 1696252.0,
+          "turn": 28.25
+        },
+        {
+          "date": "12-21",
+          "close": 10.59,
+          "pct": 2.22,
+          "vol": 1386733.0,
+          "turn": 23.1
+        },
+        {
+          "date": "12-22",
+          "close": 9.72,
+          "pct": -8.22,
+          "vol": 1371338.0,
+          "turn": 22.84
+        },
+        {
+          "date": "12-23",
+          "close": 9.74,
+          "pct": 0.21,
+          "vol": 1130137.0,
+          "turn": 18.82
+        },
+        {
+          "date": "12-24",
+          "close": 9.25,
+          "pct": -5.03,
+          "vol": 1055256.0,
+          "turn": 17.58
+        },
+        {
+          "date": "12-25",
+          "close": 8.55,
+          "pct": -7.57,
+          "vol": 1071963.0,
+          "turn": 17.85
+        },
+        {
+          "date": "12-28",
+          "close": 8.36,
+          "pct": -2.22,
+          "vol": 601382.0,
+          "turn": 10.02
+        },
+        {
+          "date": "12-29",
+          "close": 8.46,
+          "pct": 1.2,
+          "vol": 573124.0,
+          "turn": 9.55
+        },
+        {
+          "date": "12-30",
+          "close": 7.89,
+          "pct": -6.74,
+          "vol": 688554.0,
+          "turn": 11.47
+        },
+        {
+          "date": "12-31",
+          "close": 8.0,
+          "pct": 1.39,
+          "vol": 510952.0,
+          "turn": 8.51
+        }
+      ]
+    },
+    {
+      "code": "SH605305",
+      "name": "中际联合",
+      "sector": "通用设备",
+      "source_tag": "🧲 筹码骤降",
+      "note": "全市场自动海选发现 · 所属行业：通用设备",
+      "price": 25.06,
+      "pre_close": 24.9,
+      "pct": 0.64,
+      "mv_yi": 53.3,
+      "float_mv_yi": 53.3,
+      "turnover": 0.6,
+      "pe_ttm": 11.74,
+      "year_high": 49.01,
+      "year_low": 23.8,
+      "drawdown_pct": -48.9,
+      "holder": {
+        "name": "中际联合",
+        "end_date": "2026-11-30",
+        "holder_num": 25231,
+        "ratio_pct": -3.09
+      },
+      "earnings": null,
+      "catalyst_ids": [
+        "cls_922278"
+      ],
+      "catalyst_expired": false,
+      "signals": {
+        "trial": {
+          "on": false,
+          "detail": "近10日未检测到显著试盘回踩形态"
+        },
+        "ice": {
+          "on": false,
+          "detail": "回撤 48.9% / 8日振幅 5.7% / 近3日量能比 79%"
+        },
+        "lock": {
+          "on": true,
+          "detail": "最新股东户数环比 -3.09%（筹码集中）；近10日大盘下跌 3 次，逆势红盘/拒创新低 2 次"
+        },
+        "catalyst": {
+          "on": true,
+          "t_days": 1,
+          "event_id": "cls_922278",
+          "event_title": "FFR“四核全智”AI机器人生态发布…",
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
+        },
+        "risk": {
+          "on": false,
+          "label": "筹码安全",
+          "detail": "股东户数与业绩预告未见派发/暴雷风险"
+        }
+      },
+      "lit_count": 2,
+      "mini_bars": [
+        {
+          "date": "12-11",
+          "close": 25.65,
+          "pct": 0.63,
+          "vol": 15606.0,
+          "turn": 0.73
+        },
+        {
+          "date": "12-14",
+          "close": 26.02,
+          "pct": 1.44,
+          "vol": 21369.0,
+          "turn": 1.0
+        },
+        {
+          "date": "12-15",
+          "close": 25.92,
+          "pct": -0.38,
+          "vol": 16423.0,
+          "turn": 0.77
+        },
+        {
+          "date": "12-16",
+          "close": 25.62,
+          "pct": -1.16,
+          "vol": 15124.0,
+          "turn": 0.71
+        },
+        {
+          "date": "12-17",
+          "close": 25.81,
+          "pct": 0.74,
+          "vol": 29291.0,
+          "turn": 1.37
+        },
+        {
+          "date": "12-18",
+          "close": 25.48,
+          "pct": -1.28,
+          "vol": 14811.0,
+          "turn": 0.69
+        },
+        {
+          "date": "12-21",
+          "close": 25.75,
+          "pct": 1.06,
+          "vol": 15394.0,
+          "turn": 0.72
+        },
+        {
+          "date": "12-22",
+          "close": 25.8,
+          "pct": 0.19,
+          "vol": 15192.0,
+          "turn": 0.71
+        },
+        {
+          "date": "12-23",
+          "close": 25.4,
+          "pct": -1.55,
+          "vol": 17303.0,
+          "turn": 0.81
+        },
+        {
+          "date": "12-24",
+          "close": 25.3,
+          "pct": -0.39,
+          "vol": 17179.0,
+          "turn": 0.8
+        },
+        {
+          "date": "12-25",
+          "close": 24.76,
+          "pct": -2.13,
+          "vol": 21693.0,
+          "turn": 1.02
+        },
+        {
+          "date": "12-28",
+          "close": 25.35,
+          "pct": 2.38,
+          "vol": 27695.0,
+          "turn": 1.3
+        },
+        {
+          "date": "12-29",
+          "close": 25.0,
+          "pct": -1.38,
+          "vol": 14707.0,
+          "turn": 0.69
+        },
+        {
+          "date": "12-30",
+          "close": 24.9,
+          "pct": -0.4,
+          "vol": 18621.0,
+          "turn": 0.87
+        },
+        {
+          "date": "12-31",
+          "close": 25.06,
+          "pct": 0.64,
+          "vol": 12819.0,
+          "turn": 0.6
+        }
+      ]
+    },
+    {
       "code": "SH605189",
       "name": "富春染织",
       "sector": "纺织",
@@ -18440,10 +18442,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_919833",
           "event_title": "自2027年1月1日起，小汽车、摩托…",
-          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-1天）"
+          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": true,
@@ -18612,7 +18614,7 @@
           "t_days": 8,
           "event_id": "cat_earnings_window",
           "event_title": "年报预增窗口",
-          "detail": "年报预增窗口（2027-01-12，T-8天）"
+          "detail": "年报预增窗口（2027-01-13，T-8天）"
         },
         "risk": {
           "on": true,
@@ -18779,10 +18781,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_919833",
           "event_title": "自2027年1月1日起，小汽车、摩托…",
-          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，T-1天）"
+          "detail": "自2027年1月1日起，小汽车、摩托…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": true,
@@ -18940,10 +18942,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_921436",
           "event_title": "国家市场监督管理总局、国家标准委发布…",
-          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，T-1天）"
+          "detail": "国家市场监督管理总局、国家标准委发布…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": true,
@@ -19110,10 +19112,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_920737",
           "event_title": "国家医疗保障局办公室印发《创新药等新…",
-          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，T-1天）"
+          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": true,
@@ -19231,11 +19233,172 @@
       ]
     },
     {
+      "code": "SH688435",
+      "name": "英方软件",
+      "sector": "计算机软件",
+      "source_tag": "🔍 机构密调",
+      "note": "近期获 4 家机构密集调研",
+      "price": 45.6,
+      "pre_close": 38.0,
+      "pct": 20.0,
+      "mv_yi": 38.1,
+      "float_mv_yi": 25.6,
+      "turnover": 13.09,
+      "pe_ttm": -110.71,
+      "year_high": 65.56,
+      "year_low": 19.55,
+      "drawdown_pct": -30.4,
+      "holder": {
+        "end_date": "2026-09-30",
+        "holder_num": 9048,
+        "ratio_pct": 11.06
+      },
+      "earnings": null,
+      "catalyst_ids": [
+        "cls_922278"
+      ],
+      "catalyst_expired": false,
+      "signals": {
+        "trial": {
+          "on": true,
+          "detail": "4日前盘中冲高 +20.0%，随后 4 日缩量至 77% 回踩未破起涨点"
+        },
+        "ice": {
+          "on": false,
+          "detail": "回撤 30.4% / 8日振幅 47.5% / 近3日量能比 145%"
+        },
+        "lock": {
+          "on": true,
+          "detail": "近10日大盘下跌 3 次，逆势红盘/拒创新低 3 次"
+        },
+        "catalyst": {
+          "on": true,
+          "t_days": 1,
+          "event_id": "cls_922278",
+          "event_title": "FFR“四核全智”AI机器人生态发布…",
+          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-1天）"
+        },
+        "risk": {
+          "on": true,
+          "label": "股东户数单期大增 +11.06%",
+          "detail": "股东户数单期大增 +11.06%"
+        }
+      },
+      "lit_count": 3,
+      "mini_bars": [
+        {
+          "date": "12-11",
+          "close": 24.8,
+          "pct": -2.05,
+          "vol": 2284054.0,
+          "turn": 4.08
+        },
+        {
+          "date": "12-14",
+          "close": 24.5,
+          "pct": -1.21,
+          "vol": 2320367.0,
+          "turn": 4.14
+        },
+        {
+          "date": "12-15",
+          "close": 23.77,
+          "pct": -2.98,
+          "vol": 1709244.0,
+          "turn": 3.05
+        },
+        {
+          "date": "12-16",
+          "close": 23.86,
+          "pct": 0.38,
+          "vol": 2029201.0,
+          "turn": 3.62
+        },
+        {
+          "date": "12-17",
+          "close": 24.6,
+          "pct": 3.1,
+          "vol": 2067145.0,
+          "turn": 3.69
+        },
+        {
+          "date": "12-18",
+          "close": 26.8,
+          "pct": 8.94,
+          "vol": 6454593.0,
+          "turn": 11.52
+        },
+        {
+          "date": "12-21",
+          "close": 31.17,
+          "pct": 16.31,
+          "vol": 10131967.0,
+          "turn": 18.08
+        },
+        {
+          "date": "12-22",
+          "close": 34.2,
+          "pct": 9.72,
+          "vol": 12077480.0,
+          "turn": 21.56
+        },
+        {
+          "date": "12-23",
+          "close": 31.2,
+          "pct": -8.77,
+          "vol": 7612158.0,
+          "turn": 13.59
+        },
+        {
+          "date": "12-24",
+          "close": 34.34,
+          "pct": 10.06,
+          "vol": 10018666.0,
+          "turn": 17.88
+        },
+        {
+          "date": "12-25",
+          "close": 37.68,
+          "pct": 9.73,
+          "vol": 13069444.0,
+          "turn": 23.33
+        },
+        {
+          "date": "12-28",
+          "close": 36.56,
+          "pct": -2.97,
+          "vol": 11005928.0,
+          "turn": 19.64
+        },
+        {
+          "date": "12-29",
+          "close": 39.28,
+          "pct": 7.44,
+          "vol": 11923432.0,
+          "turn": 21.28
+        },
+        {
+          "date": "12-30",
+          "close": 38.0,
+          "pct": -3.26,
+          "vol": 10021832.0,
+          "turn": 17.89
+        },
+        {
+          "date": "12-31",
+          "close": 45.6,
+          "pct": 20.0,
+          "vol": 7334161.0,
+          "turn": 13.09
+        }
+      ]
+    },
+    {
       "code": "SH688765",
       "name": "禾元生物-U",
       "sector": "生物医药",
       "source_tag": "🔍 机构密调",
-      "note": "近期获 17 家机构密集调研",
+      "note": "近期获 5 家机构密集调研",
       "price": 33.55,
       "pre_close": 32.83,
       "pct": 2.19,
@@ -19271,10 +19434,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_920737",
           "event_title": "国家医疗保障局办公室印发《创新药等新…",
-          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，T-1天）"
+          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": true,
@@ -19432,10 +19595,10 @@
         },
         "catalyst": {
           "on": true,
-          "t_days": 1,
+          "t_days": 0,
           "event_id": "cls_920737",
           "event_title": "国家医疗保障局办公室印发《创新药等新…",
-          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，T-1天）"
+          "detail": "国家医疗保障局办公室印发《创新药等新…（2027-01-01，今日兑现）"
         },
         "risk": {
           "on": true,
@@ -19549,176 +19712,6 @@
           "pct": 3.54,
           "vol": 4981595.0,
           "turn": 3.71
-        }
-      ]
-    },
-    {
-      "code": "SZ300853",
-      "name": "申昊科技",
-      "sector": "通用设备",
-      "source_tag": "📈 业绩预增",
-      "note": "最新业绩预告：预增（预增 +127%~+149%）",
-      "price": 25.24,
-      "pre_close": 23.94,
-      "pct": 5.43,
-      "mv_yi": 37.1,
-      "float_mv_yi": 36.9,
-      "turnover": 2.77,
-      "pe_ttm": -30.09,
-      "year_high": 40.85,
-      "year_low": 17.5,
-      "drawdown_pct": -38.2,
-      "holder": {
-        "end_date": "2026-09-30",
-        "holder_num": 13727,
-        "ratio_pct": 6.22
-      },
-      "earnings": {
-        "name": "申昊科技",
-        "predict_type": "预增",
-        "notice_date": "2026-10-16",
-        "amp_low": 127.37,
-        "amp_high": 148.68,
-        "is_positive": true,
-        "is_risk": false
-      },
-      "catalyst_ids": [
-        "cls_922278",
-        "cat_earnings_window"
-      ],
-      "catalyst_expired": false,
-      "signals": {
-        "trial": {
-          "on": false,
-          "detail": "近10日未检测到显著试盘回踩形态"
-        },
-        "ice": {
-          "on": false,
-          "detail": "回撤 38.2% / 8日振幅 26.7% / 近3日量能比 75%"
-        },
-        "lock": {
-          "on": true,
-          "detail": "近10日大盘下跌 3 次，逆势红盘/拒创新低 2 次"
-        },
-        "catalyst": {
-          "on": true,
-          "t_days": 2,
-          "event_id": "cls_922278",
-          "event_title": "FFR“四核全智”AI机器人生态发布…",
-          "detail": "FFR“四核全智”AI机器人生态发布…（2027-01-04，T-2天）"
-        },
-        "risk": {
-          "on": true,
-          "label": "股东户数单期大增 +6.22%",
-          "detail": "股东户数单期大增 +6.22%"
-        }
-      },
-      "lit_count": 2,
-      "mini_bars": [
-        {
-          "date": "12-11",
-          "close": 25.08,
-          "pct": 0.24,
-          "vol": 30521.0,
-          "turn": 2.09
-        },
-        {
-          "date": "12-14",
-          "close": 25.48,
-          "pct": 1.59,
-          "vol": 36389.0,
-          "turn": 2.49
-        },
-        {
-          "date": "12-15",
-          "close": 26.05,
-          "pct": 2.24,
-          "vol": 42862.0,
-          "turn": 2.94
-        },
-        {
-          "date": "12-16",
-          "close": 26.79,
-          "pct": 2.84,
-          "vol": 65768.0,
-          "turn": 4.51
-        },
-        {
-          "date": "12-17",
-          "close": 28.7,
-          "pct": 7.13,
-          "vol": 110189.0,
-          "turn": 7.55
-        },
-        {
-          "date": "12-18",
-          "close": 28.4,
-          "pct": -1.05,
-          "vol": 94254.0,
-          "turn": 6.46
-        },
-        {
-          "date": "12-21",
-          "close": 29.5,
-          "pct": 3.87,
-          "vol": 96255.0,
-          "turn": 6.6
-        },
-        {
-          "date": "12-22",
-          "close": 28.85,
-          "pct": -2.2,
-          "vol": 62052.0,
-          "turn": 4.25
-        },
-        {
-          "date": "12-23",
-          "close": 27.85,
-          "pct": -3.47,
-          "vol": 50563.0,
-          "turn": 3.47
-        },
-        {
-          "date": "12-24",
-          "close": 28.72,
-          "pct": 3.12,
-          "vol": 65229.0,
-          "turn": 4.47
-        },
-        {
-          "date": "12-25",
-          "close": 26.6,
-          "pct": -7.38,
-          "vol": 50938.0,
-          "turn": 3.49
-        },
-        {
-          "date": "12-28",
-          "close": 25.89,
-          "pct": -2.67,
-          "vol": 45217.0,
-          "turn": 3.1
-        },
-        {
-          "date": "12-29",
-          "close": 25.96,
-          "pct": 0.27,
-          "vol": 33268.0,
-          "turn": 2.28
-        },
-        {
-          "date": "12-30",
-          "close": 23.94,
-          "pct": -7.78,
-          "vol": 47330.0,
-          "turn": 3.24
-        },
-        {
-          "date": "12-31",
-          "close": 25.24,
-          "pct": 5.43,
-          "vol": 40411.0,
-          "turn": 2.77
         }
       ]
     }
